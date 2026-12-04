@@ -1,0 +1,18 @@
+{
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T01:39:51.160424",
+    "run_options": {
+        "Soft/Custom Weight": 10.0,
+        "Total Iterations": 10000,
+        "Acceptance Method": "Fixed Temperature Metropolis",
+        "Starting Temperature": 20.0,
+        "Cooling Rate": 0.0,
+        "Maximum Candidates": 1
+    },
+    "total_candidates_generated": 132742687,
+    "starting_custom_penalty": 389.84,
+    "ending_custom_penalty": 389.6,
+    "starting_weighted_objective_penalty": 659.84,
+    "ending_weighted_objective_penalty": 1049.6,
+    "time_elapsed_seconds": 1100.9435
+}

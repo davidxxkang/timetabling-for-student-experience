@@ -1,0 +1,4 @@
+[server]
+fileWatcherType = "none"
+runOnSave = false
+websocketPingInterval = 30

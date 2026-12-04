@@ -1,0 +1,16 @@
+Soft/Custom Weight,Total Iterations,Acceptance Method,Starting Temperature,Cooling Rate,Maximum Candidates
+10,10000,Simulated Annealing,20.0,0.999,1
+10,10000,Simulated Annealing,50.0,0.999,1
+10,10000,Simulated Annealing,80.0,0.999,1
+10,10000,Simulated Annealing,20.0,0.9995,1
+10,10000,Simulated Annealing,50.0,0.9995,1
+10,10000,Simulated Annealing,80.0,0.9995,1
+10,10000,Fixed Temperature Metropolis,20.0,0.0,1
+10,10000,Fixed Temperature Metropolis,50.0,0.0,1
+10,10000,Fixed Temperature Metropolis,80.0,0.0,1
+10,2000,First Improvement,0.0,0.0,5
+10,2000,First Improvement,0.0,0.0,10
+10,2000,First Improvement,0.0,0.0,20
+10,2000,Best Improvement,0.0,0.0,5
+10,2000,Best Improvement,0.0,0.0,10
+10,2000,Best Improvement,0.0,0.0,20

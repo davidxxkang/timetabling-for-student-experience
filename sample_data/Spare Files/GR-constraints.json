@@ -1,0 +1,3726 @@
+{
+  "AssignTime": [
+    {
+      "Name": "AssignTimes",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "AllEvents"
+          ]
+        }
+      ]
+    }
+  ],
+  "SplitEvents": [
+    {
+      "Name": "Split all events to duration 1",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "AllEvents"
+          ]
+        }
+      ],
+      "MinimumDuration": 1,
+      "MaximumDuration": 1,
+      "MinimumAmount": 1,
+      "MaximumAmount": 999
+    }
+  ],
+  "PreferTimes": [
+    {
+      "Name": "PreferTimesConstraint_T0",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T1",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "2",
+            "280",
+            "281",
+            "282",
+            "283",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T2",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T3",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T4",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "86",
+            "87",
+            "88",
+            "89",
+            "90",
+            "91"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T5",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "126",
+            "127",
+            "128",
+            "129",
+            "130",
+            "131"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T6",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "132",
+            "133",
+            "134",
+            "135",
+            "136",
+            "263"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T7",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "137",
+            "138",
+            "139",
+            "140",
+            "141",
+            "142",
+            "143"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T8",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "144",
+            "145",
+            "146",
+            "147",
+            "148",
+            "264",
+            "265"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T9",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "149",
+            "150",
+            "151",
+            "152",
+            "153",
+            "154",
+            "155"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T10",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "156",
+            "157",
+            "158",
+            "159",
+            "160",
+            "161",
+            "162",
+            "163"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T11",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "164",
+            "165",
+            "166",
+            "167",
+            "168",
+            "169",
+            "170",
+            "171"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T12",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "172",
+            "173",
+            "174",
+            "175",
+            "176",
+            "177",
+            "178"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T13",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "179",
+            "180",
+            "181",
+            "182",
+            "183",
+            "184",
+            "185",
+            "186"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T14",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "100",
+            "261",
+            "96",
+            "97",
+            "98",
+            "99"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T15",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "101",
+            "102",
+            "103",
+            "104",
+            "105",
+            "106"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T16",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "107",
+            "108",
+            "109",
+            "110",
+            "111"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T17",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "112",
+            "113",
+            "114",
+            "115",
+            "116",
+            "262"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T18",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "117",
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T19",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "270",
+            "275",
+            "276",
+            "277",
+            "278",
+            "279"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T20",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "187",
+            "188",
+            "189",
+            "190",
+            "191",
+            "192",
+            "271",
+            "272",
+            "273",
+            "274"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T21",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "92",
+            "93",
+            "94",
+            "95"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T22",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "193",
+            "194",
+            "195",
+            "225",
+            "227",
+            "229",
+            "231",
+            "233"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T23",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "212",
+            "213",
+            "214",
+            "215",
+            "216",
+            "217",
+            "252",
+            "259"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T24",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "218",
+            "219",
+            "220",
+            "221",
+            "222",
+            "223",
+            "253",
+            "260"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T25",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "196",
+            "197",
+            "224",
+            "226",
+            "228",
+            "230",
+            "232",
+            "266"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T26",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "198",
+            "199",
+            "200",
+            "201",
+            "202",
+            "203",
+            "204",
+            "205",
+            "206",
+            "207",
+            "208",
+            "209",
+            "210",
+            "211"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T27",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "234",
+            "235",
+            "236",
+            "237"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T28",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "238",
+            "239",
+            "254",
+            "255",
+            "256",
+            "257"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T29",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "240",
+            "241",
+            "242",
+            "258"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T31",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79",
+            "80",
+            "81",
+            "82",
+            "83",
+            "84",
+            "85"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T32",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T33",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T34",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "67",
+            "68"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T35",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "243",
+            "244",
+            "245",
+            "246",
+            "247",
+            "248",
+            "249",
+            "250",
+            "251"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "PreferTimesConstraint_T36",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Events",
+          "values": [
+            "267",
+            "268",
+            "269"
+          ]
+        }
+      ],
+      "Times": [
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    }
+  ],
+  "LinkEvents": [
+    {
+      "Name": "LinkedEvents_0",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_1",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_1"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_2",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_2"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_3",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_3"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_4",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_4"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_5",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_5"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_6",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_6"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_7",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_7"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_8",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_8"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_9",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_9"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_10",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_10"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_11",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_11"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_12",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_12"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_13",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_13"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_14",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_14"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_15",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_15"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_16",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_16"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_17",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_17"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_18",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_18"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_19",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_19"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_20",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_20"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_21",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_21"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_22",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_22"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_23",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_23"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_24",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_24"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_25",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_25"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_26",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_26"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_27",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_27"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_28",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_28"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_29",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_29"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_30",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_30"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_31",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_31"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_32",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_32"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_33",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_33"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_34",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_34"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_35",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_35"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_36",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_36"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_37",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_37"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_38",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_38"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_39",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_39"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_40",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_40"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LinkedEvents_41",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "LinkedEvents_41"
+          ]
+        }
+      ]
+    }
+  ],
+  "SpreadEvents": [
+    {
+      "Name": "Spread Events max 1 per day",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "1",
+            "10",
+            "100",
+            "101",
+            "102",
+            "103",
+            "104",
+            "105",
+            "106",
+            "107",
+            "108",
+            "109",
+            "11",
+            "110",
+            "111",
+            "112",
+            "113",
+            "114",
+            "115",
+            "116",
+            "117",
+            "118",
+            "119",
+            "12",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125",
+            "126",
+            "127",
+            "128",
+            "129",
+            "13",
+            "130",
+            "131",
+            "132",
+            "133",
+            "134",
+            "135",
+            "136",
+            "137",
+            "138",
+            "139",
+            "14",
+            "140",
+            "141",
+            "142",
+            "143",
+            "144",
+            "145",
+            "146",
+            "147",
+            "148",
+            "149",
+            "15",
+            "150",
+            "151",
+            "152",
+            "153",
+            "154",
+            "155",
+            "156",
+            "157",
+            "158",
+            "159",
+            "16",
+            "160",
+            "161",
+            "162",
+            "163",
+            "164",
+            "165",
+            "166",
+            "167",
+            "168",
+            "169",
+            "17",
+            "170",
+            "171",
+            "172",
+            "173",
+            "174",
+            "175",
+            "176",
+            "177",
+            "178",
+            "179",
+            "18",
+            "180",
+            "181",
+            "182",
+            "183",
+            "184",
+            "185",
+            "186",
+            "187",
+            "188",
+            "189",
+            "19",
+            "190",
+            "191",
+            "192",
+            "193",
+            "194",
+            "195",
+            "196",
+            "197",
+            "198",
+            "199",
+            "2",
+            "20",
+            "200",
+            "201",
+            "202",
+            "203",
+            "204",
+            "205",
+            "206",
+            "207",
+            "208",
+            "209",
+            "21",
+            "210",
+            "211",
+            "212",
+            "213",
+            "214",
+            "215",
+            "216",
+            "217",
+            "218",
+            "219",
+            "22",
+            "220",
+            "221",
+            "222",
+            "223",
+            "224",
+            "225",
+            "226",
+            "227",
+            "228",
+            "229",
+            "23",
+            "230",
+            "231",
+            "232",
+            "233",
+            "234",
+            "235",
+            "236",
+            "237",
+            "238",
+            "239",
+            "24",
+            "240",
+            "241",
+            "242",
+            "243",
+            "244",
+            "245",
+            "246",
+            "247",
+            "248",
+            "249",
+            "25",
+            "250",
+            "251",
+            "252",
+            "253",
+            "254",
+            "255",
+            "256",
+            "257",
+            "258",
+            "259",
+            "26",
+            "260",
+            "261",
+            "262",
+            "263",
+            "264",
+            "265",
+            "266",
+            "267",
+            "268",
+            "269",
+            "27",
+            "270",
+            "271",
+            "272",
+            "273",
+            "274",
+            "275",
+            "276",
+            "277",
+            "278",
+            "279",
+            "28",
+            "280",
+            "281",
+            "282",
+            "283",
+            "29",
+            "3",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "4",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "5",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "6",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66",
+            "67",
+            "68",
+            "69",
+            "7",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79",
+            "8",
+            "80",
+            "81",
+            "82",
+            "83",
+            "84",
+            "85",
+            "86",
+            "87",
+            "88",
+            "89",
+            "9",
+            "90",
+            "91",
+            "92",
+            "93",
+            "94",
+            "95",
+            "96",
+            "97",
+            "98",
+            "99"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 0,
+      "Maximum": 1
+    }
+  ],
+  "AvoidClashes": [
+    {
+      "Name": "AvoidClashesConstraintAllTeachers",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "allTeachers"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "AvoidClashesConstraintClasses",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "Class_A1",
+            "Class_A2",
+            "Class_A3",
+            "Class_A4",
+            "Class_B1",
+            "Class_B2",
+            "Class_B3",
+            "Class_B4",
+            "Class_B5",
+            "Class_C1",
+            "Class_C2",
+            "Class_C3",
+            "Class_C4",
+            "Class_C5"
+          ]
+        }
+      ]
+    }
+  ],
+  "AvoidUnavailableTimes": [
+    {
+      "Name": "Forbidden times for teacher T21",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T21"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6"
+      ]
+    },
+    {
+      "Name": "Forbidden times for teacher T26",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T26"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "We_0",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5",
+        "We_6"
+      ]
+    },
+    {
+      "Name": "Forbidden times for teacher T30",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T30"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6",
+        "Tu_0",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "Tu_6"
+      ]
+    },
+    {
+      "Name": "Forbidden times for teacher T36",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T36"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_0",
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Fr_6",
+        "Mo_0",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Mo_6",
+        "Th_0",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Th_6"
+      ]
+    }
+  ],
+  "LimitIdleTimes": [
+    {
+      "Name": "No idle times for teachers on Mo",
+      "Required": false,
+      "Weight": "5",
+      "CostFunction": "Quadratic",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "allTeachers"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Mo"
+      ],
+      "Minimum": 0,
+      "Maximum": 0
+    },
+    {
+      "Name": "No idle times for teachers on Tu",
+      "Required": false,
+      "Weight": "5",
+      "CostFunction": "Quadratic",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "allTeachers"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Tu"
+      ],
+      "Minimum": 0,
+      "Maximum": 0
+    },
+    {
+      "Name": "No idle times for teachers on We",
+      "Required": false,
+      "Weight": "5",
+      "CostFunction": "Quadratic",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "allTeachers"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "We"
+      ],
+      "Minimum": 0,
+      "Maximum": 0
+    },
+    {
+      "Name": "No idle times for teachers on Th",
+      "Required": false,
+      "Weight": "5",
+      "CostFunction": "Quadratic",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "allTeachers"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Th"
+      ],
+      "Minimum": 0,
+      "Maximum": 0
+    },
+    {
+      "Name": "No idle times for teachers on Fr",
+      "Required": false,
+      "Weight": "5",
+      "CostFunction": "Quadratic",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "allTeachers"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr"
+      ],
+      "Minimum": 0,
+      "Maximum": 0
+    }
+  ],
+  "LimitBusyTimes": [
+    {
+      "Name": "Teacher=T0 Week hours=10",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T0"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 1,
+      "Maximum": 3
+    },
+    {
+      "Name": "Teacher=T1 Week hours=18",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T1"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T2 Week hours=18",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T2"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T3 Week hours=10",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T3"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 1,
+      "Maximum": 3
+    },
+    {
+      "Name": "Teacher=T4 Week hours=14",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T4"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T5 Week hours=15",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T5"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T6 Week hours=14",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T6"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T7 Week hours=15",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T7"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T8 Week hours=17",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T8"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T9 Week hours=17",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T9"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T10 Week hours=17",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T10"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T11 Week hours=18",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T11"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T12 Week hours=19",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T12"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T13 Week hours=17",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T13"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T14 Week hours=18",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T14"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T15 Week hours=20",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T15"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T16 Week hours=18",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T16"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T17 Week hours=18",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T17"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T18 Week hours=18",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T18"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T19 Week hours=6",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T19"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 1,
+      "Maximum": 2
+    },
+    {
+      "Name": "Teacher=T20 Week hours=16",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T20"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T21 Week hours=8",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T21"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T22 Week hours=16",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T22"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T23 Week hours=18",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T23"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T24 Week hours=18",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T24"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 3,
+      "Maximum": 5
+    },
+    {
+      "Name": "Teacher=T25 Week hours=16",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T25"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T26 Week hours=14",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T26"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Th",
+        "Tu"
+      ],
+      "Minimum": 4,
+      "Maximum": 6
+    },
+    {
+      "Name": "Teacher=T27 Week hours=12",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T27"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 1,
+      "Maximum": 3
+    },
+    {
+      "Name": "Teacher=T28 Week hours=14",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T28"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T29 Week hours=11",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T29"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 1,
+      "Maximum": 3
+    },
+    {
+      "Name": "Teacher=T30 Week hours=6",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T30"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T31 Week hours=14",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T31"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T32 Week hours=12",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T32"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 1,
+      "Maximum": 3
+    },
+    {
+      "Name": "Teacher=T33 Week hours=16",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T33"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T34 Week hours=4",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T34"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 1,
+      "Maximum": 2
+    },
+    {
+      "Name": "Teacher=T35 Week hours=14",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T35"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Fr",
+        "Mo",
+        "Th",
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    },
+    {
+      "Name": "Teacher=T36 Week hours=6",
+      "Required": false,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T36"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "Tu",
+        "We"
+      ],
+      "Minimum": 2,
+      "Maximum": 4
+    }
+  ]
+}

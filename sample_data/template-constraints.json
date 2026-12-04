@@ -1,0 +1,570 @@
+{
+  "AssignTime": [
+    {
+      "Name": "Assign all lessons",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "all_events"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "1000",
+      "CostFunction": "Quadratic"
+    }
+  ],
+  "AvoidUnavailableTimes": [
+    {
+      "Name": "Slots marked for Lunch G9-12",
+      "Times": [
+        "Mo_7",
+        "Tu_7",
+        "We_7",
+        "Th_7",
+        "Fr_7"
+      ],
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "Grade9",
+            "Grade10",
+            "Grade11",
+            "Grade12"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "1000",
+      "CostFunction": "Quadratic"
+    },
+    {
+      "Name": "Slots marked for Assembly G9-12",
+      "Times": [
+        "Fr_6"
+      ],
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "Grade9",
+            "Grade10",
+            "Grade11",
+            "Grade12"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "1000",
+      "CostFunction": "Quadratic"
+    },
+    {
+      "Name": "Slots marked for Lunch G1-8",
+      "Times": [
+        "Mo_6",
+        "Tu_6",
+        "We_6",
+        "Th_6",
+        "Fr_6"
+      ],
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "Grade1",
+            "Grade2",
+            "Grade3",
+            "Grade4",
+            "Grade5",
+            "Grade6",
+            "Grade7",
+            "Grade8"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "1000",
+      "CostFunction": "Quadratic"
+    },
+    {
+      "Name": "Slots marked for Assembly G6-8",
+      "Times": [
+        "Fr_5"
+      ],
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "Grade6",
+            "Grade7",
+            "Grade8"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "1000",
+      "CostFunction": "Quadratic"
+    },
+    {
+      "Name": "Slots marked for Assembly G1-5",
+      "Times": [
+        "Fr_4"
+      ],
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "Grade1",
+            "Grade2",
+            "Grade3",
+            "Grade4",
+            "Grade5"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "1000",
+      "CostFunction": "Quadratic"
+    },
+    {
+      "Name": "Slots marked for Dismissal G1-8",
+      "Times": [
+        "Mo_11",
+        "Tu_11",
+        "We_11",
+        "Th_11"
+      ],
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "Grade1",
+            "Grade2",
+            "Grade3",
+            "Grade4",
+            "Grade5",
+            "Grade6",
+            "Grade7",
+            "Grade8"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "1000",
+      "CostFunction": "Quadratic"
+    },
+    {
+      "Name": "Slots marked for Dismissal G6-8",
+      "Times": [
+        "Mo_11",
+        "Tu_11",
+        "We_11",
+        "Th_11"
+      ],
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "Grade1",
+            "Grade2",
+            "Grade3",
+            "Grade4",
+            "Grade5",
+            "Grade6",
+            "Grade7",
+            "Grade8"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "1000",
+      "CostFunction": "Quadratic"
+    }
+  ],
+  "PreferTimes": [
+    {
+      "Name": "Preferred Times for morning homeroom",
+      "Times": [
+        "Mo_1",
+        "Tu_1",
+        "We_1",
+        "Th_1",
+        "Fr_1"
+      ],
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "morning_homeroom"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "1000",
+      "CostFunction": "Quadratic"
+    },
+    {
+      "Name": "Preferred Times for afternoon homeroom",
+      "Times": [
+        "Mo_7",
+        "Tu_7",
+        "We_7",
+        "Th_7",
+        "Fr_7"
+      ],
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "afternoon_homeroom"
+          ]
+        }
+      ],
+      "Required": true
+    }
+  ],
+  "AvoidClashes": [
+    {
+      "Name": "AvoidClashesConstraint_TE",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "all_teachers"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "500",
+      "CostFunction": "Linear"
+    },
+    {
+      "Name": "AvoidClashesConstraint",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "all_students"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "50",
+      "CostFunction": "Linear"
+    }
+  ],
+  "LimitIdleTimes": [
+    {
+      "Name": "LimitIdle",
+      "TimeGroups": [
+        "Mo",
+        "Tu",
+        "We",
+        "Th",
+        "Fr"
+      ],
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "all_students"
+          ]
+        }
+      ],
+      "Required": false,
+      "Weight": "4",
+      "CostFunction": "Linear",
+      "Minimum": 1,
+      "Maximum": 5
+    }
+  ],
+  "LimitBusyTimes": [
+    {
+      "Name": "LimitBusy",
+      "TimeGroups": [
+        "Mo",
+        "Tu",
+        "We",
+        "Th",
+        "Fr"
+      ],
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "all_students"
+          ]
+        }
+      ],
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "Minimum": 1,
+      "Maximum": 55
+    }
+  ],
+  "SpreadEvents": [
+    {
+      "Name": "EventSpreadingConstraint_UnifiedGroup",
+      "TimeGroups": [
+        "Mo",
+        "Tu",
+        "We",
+        "Th",
+        "Fr"
+      ],
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "eg_AP_CSP",
+            "eg_AP_Calculus_AB",
+            "eg_AP_Chinese_I",
+            "eg_AP_Chinese_II",
+            "eg_AP_English_Literature",
+            "eg_AP_Environmental_Science",
+            "eg_AP_Human_Geo",
+            "eg_AP_Physics_C",
+            "eg_EAL_G4_5",
+            "eg_EAL_G6",
+            "eg_EAL_G7",
+            "eg_EAL_G8",
+            "eg_English_2",
+            "eg_English_G1",
+            "eg_English_G1_Sky",
+            "eg_English_G2",
+            "eg_English_G3",
+            "eg_English_G4",
+            "eg_English_G5",
+            "eg_English_G6",
+            "eg_English_G7",
+            "eg_English_G8",
+            "eg_Reading_and_Writing",
+            "eg_English_9_A",
+            "eg_English_9_B",
+            "eg_World_Lit_Honors",
+            "eg_American_Lit",
+            "eg_British_Literature_A",
+            "eg_British_Literature_B",
+            "eg_Math_G1",
+            "eg_Math_G2",
+            "eg_Math_G3",
+            "eg_Math_G4_Ocean",
+            "eg_Math_G4_Sky",
+            "eg_Math_G5",
+            "eg_Math_G6_Ocean",
+            "eg_Math_G6_Sky",
+            "eg_Math_G7_Ocean",
+            "eg_Math_G7_Sky",
+            "eg_Math_G8_Ocean",
+            "eg_Math_G8_Sky",
+            "eg_Consumer_Math",
+            "eg_Algebra_I_A",
+            "eg_Algebra_I_B",
+            "eg_Geometry",
+            "eg_Algebra_2A",
+            "eg_Algebra_2B",
+            "eg_Precalculus",
+            "eg_Science_G1",
+            "eg_Science_G2",
+            "eg_Science_G3",
+            "eg_Science_G4_Ocean",
+            "eg_Science_G4_Sky",
+            "eg_Science_G5",
+            "eg_Science_G6_Ocean",
+            "eg_Science_G6_Sky",
+            "eg_Science_G7_Ocean",
+            "eg_Science_G7_Sky",
+            "eg_Science_G8_Ocean",
+            "eg_Science_G8_Sky",
+            "eg_Integrated_Science_A",
+            "eg_Integrated_Science_B",
+            "eg_Biology_A",
+            "eg_Biology_B",
+            "eg_Anatomy_and_Physiology",
+            "eg_Chemistry",
+            "eg_Physics",
+            "eg_CFL_G1_2",
+            "eg_CFL_G3_4_A",
+            "eg_CFL_G3_4_B",
+            "eg_CFL_G5_6A",
+            "eg_CFL_G5_6B",
+            "eg_CFL_G7_8A",
+            "eg_CFL_G7_8B",
+            "eg_CFL_HS_Section_A",
+            "eg_CFL_HS_Section_B",
+            "eg_Chinese_G1_Local",
+            "eg_Chinese_G2_Local",
+            "eg_Chinese_G3_Local",
+            "eg_Chinese_G4_Local",
+            "eg_Chinese_G5_Local",
+            "eg_Chinese_G6_Local",
+            "eg_Chinese_G7_Li",
+            "eg_Chinese_G7_Ren",
+            "eg_Chinese_G8_Li",
+            "eg_Chinese_G8_Ren",
+            "eg_Chinese_G9_Local_Li",
+            "eg_Chinese_G9_Local_Ren",
+            "eg_GS_G1",
+            "eg_GS_G2",
+            "eg_GS_G3",
+            "eg_GS_G4_Ocean",
+            "eg_GS_G4_Sky",
+            "eg_GS_G5",
+            "eg_SS_G6",
+            "eg_SS_G7_Ocean",
+            "eg_SS_G7_Sky",
+            "eg_SS_G8_Ocean",
+            "eg_SS_G8_Sky",
+            "eg_US_History",
+            "eg_World_History",
+            "eg_HK_Civics_Sem1",
+            "eg_Religion_G1",
+            "eg_Religion_G2",
+            "eg_Religion_G3",
+            "eg_Religion_G4_Ocean",
+            "eg_Religion_G4_Sky",
+            "eg_Religion_G5",
+            "eg_Religion_G6",
+            "eg_Religion_G7_Ocean",
+            "eg_Religion_G7_Sky",
+            "eg_Religion_G8_Ocean",
+            "eg_Religion_G8_Sky",
+            "eg_Religion_G9_A",
+            "eg_Religion_G9_B",
+            "eg_Religion_G10_A",
+            "eg_Religion_G10_B",
+            "eg_Religion_G11",
+            "eg_Religion_G12",
+            "eg_Study_Skills_Sem_1",
+            "eg_Career_Counseling_G12",
+            "eg_Yearbook_HS",
+            "eg_Newsletter",
+            "eg_Homeroom_Access_G1A",
+            "eg_Homeroom_Access_G1P",
+            "eg_Homeroom_Access_G2A",
+            "eg_Homeroom_Access_G2P",
+            "eg_Homeroom_Access_G3A",
+            "eg_Homeroom_Access_G3P",
+            "eg_Homeroom_Access_G4A_Ocean",
+            "eg_Homeroom_Access_G4P_Ocean",
+            "eg_Homeroom_Access_G4A_Sky",
+            "eg_Homeroom_Access_G4P_Sky",
+            "eg_Homeroom_Access_G5",
+            "eg_Homeroom_Access_G6_Ocean",
+            "eg_Homeroom_Access_G6_Sky",
+            "eg_Homeroom_Access_G7_Ocean",
+            "eg_Homeroom_Access_G7_Sky",
+            "eg_Homeroom_Access_G8_Ocean",
+            "eg_Homeroom_Access_G8_Sky",
+            "eg_Homeroom_Access_G9_Ocean",
+            "eg_Homeroom_Access_G9_Sky",
+            "eg_Homeroom_Access_G10_Ocean",
+            "eg_Homeroom_Access_G10_Sky",
+            "eg_Homeroom_Access_G11_Ocean",
+            "eg_Homeroom_Access_G11_Sky",
+            "eg_Homeroom_Access_G12_Ocean",
+            "eg_Homeroom_Access_G12_Sky",
+            "eg_Art_G1",
+            "eg_Art_G2",
+            "eg_Art_G3",
+            "eg_Art_G4_Ocean",
+            "eg_Art_G4_Sky",
+            "eg_Art_G5",
+            "eg_Art_G6",
+            "eg_Art_G7_Ocean",
+            "eg_Art_G7_Sky",
+            "eg_Art_G8_Ocean",
+            "eg_Art_G8_Sky",
+            "eg_Art_HS",
+            "eg_ICT_G1",
+            "eg_ICT_G2",
+            "eg_ICT_G3",
+            "eg_ICT_G4O",
+            "eg_ICT_G4S",
+            "eg_ICT_G5",
+            "eg_ICT_G6",
+            "eg_ICT_G7",
+            "eg_ICT_G8_Ocean",
+            "eg_ICT_G8_Sky",
+            "eg_Digital_Design",
+            "eg_HS_STEM_Lab",
+            "eg_Music_G1",
+            "eg_Music_G2",
+            "eg_Music_G3",
+            "eg_Music_G4_Ocean",
+            "eg_Music_G4_Sky",
+            "eg_Orchestra_G5",
+            "eg_Orchestra_G6_Ocean",
+            "eg_Orchestra_G6_Sky",
+            "eg_Orchestra_G7_Ocean",
+            "eg_Orchestra_G7_Sky",
+            "eg_Orchestra_G8",
+            "eg_Handbells_G8",
+            "eg_Handbells_HS",
+            "eg_Choir_HS",
+            "eg_PE_Aerobics",
+            "eg_PE_G1",
+            "eg_PE_G2",
+            "eg_PE_G3",
+            "eg_PE_G4",
+            "eg_PE_G5",
+            "eg_PE_G6",
+            "eg_PE_G7_Ocean",
+            "eg_PE_G7_Sky",
+            "eg_PE_G8_Ocean",
+            "eg_PE_G8_Sky",
+            "eg_PE_Soccer_Boys",
+            "eg_PE_Volleyball_Boys",
+            "eg_PE_Volleyball_Girls"
+          ]
+        }
+      ],
+      "Required": false,
+      "Weight": "30",
+      "CostFunction": "Linear",
+      "Minimum": 0,
+      "Maximum": 1
+    }
+  ],
+  "SplitEvents": [
+    {
+      "Name": "EventSplittingConstraint",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "all_events"
+          ]
+        }
+      ],
+      "Required": true,
+      "Weight": "5",
+      "CostFunction": "Linear",
+      "MinimumDuration": 1,
+      "MaximumDuration": 1,
+      "MinimumAmount": 1,
+      "MaximumAmount": 2
+    },
+    {
+      "Name": "EventSplittingConstraintFull",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "all_events"
+          ]
+        }
+      ],
+      "Required": false,
+      "Weight": "5",
+      "CostFunction": "Linear",
+      "MinimumDuration": 1,
+      "MaximumDuration": 1,
+      "MinimumAmount": 1,
+      "MaximumAmount": 1
+    }
+  ]
+}

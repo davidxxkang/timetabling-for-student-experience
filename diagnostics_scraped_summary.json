@@ -1,0 +1,1280 @@
+[
+  {
+    "run_folder": "diagnostics/Italy_20261202_235218",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-02T23:52:19.097467",
+    "time_elapsed_minutes": 19.4,
+    "final_objective_cost": 669.84,
+    "custom_penalty": 389.84,
+    "total_candidates_generated": 130781530.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 130781530.0,
+    "candidate_reason_distribution": {
+      "swap_DurationMismatch": {
+        "count": 62138598.0,
+        "share_of_reasons_pct": 47.5133
+      },
+      "swap_DisjointPeople": {
+        "count": 60922800.0,
+        "share_of_reasons_pct": 46.5836
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3096596.0,
+        "share_of_reasons_pct": 2.3678
+      },
+      "swap_SlotConflict": {
+        "count": 2349347.0,
+        "share_of_reasons_pct": 1.7964
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0076
+      },
+      "shift_SlotConflict": {
+        "count": 62872.0,
+        "share_of_reasons_pct": 0.0481
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 2008577.0,
+        "share_of_reasons_pct": 1.5358
+      },
+      "shift_InvalidBounds": {
+        "count": 187788.0,
+        "share_of_reasons_pct": 0.1436
+      },
+      "shift_accepted": {
+        "count": 4952.0,
+        "share_of_reasons_pct": 0.0038
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.84,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 669.84,
+      "iter_final_current_total": 389.84,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 28.0,
+      "eval_last_hard_penalty": 1.0,
+      "eval_last_weighted_penalty": 679.84,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 2959.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 1984.0,
+      "eval_sum_soft_delta": 43302.0,
+      "eval_sum_custom_timing_delta": -33.24,
+      "eval_sum_custom_order_delta": -76.5,
+      "eval_sum_objective_delta": 434894.26,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 1984,
+        "[SFreePeriodsConstraint_64]->+1.00": 1815,
+        "[SFreePeriodsConstraint_64]->+2.00": 1365,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 983,
+        "[SFreePeriodsConstraint_64]->+3.00": 428,
+        "[SFreePeriodsConstraint_18]->+100.00": 216,
+        "[SFreePeriodsConstraint_64]->+4.00": 148,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 146,
+        "[SFreePeriodsConstraint_64]->-1.00": 144,
+        "[SFreePeriodsConstraint_18]->+200.00": 39
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_001001",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T00:10:01.936910",
+    "time_elapsed_minutes": 17.7,
+    "final_objective_cost": 729.84,
+    "custom_penalty": 389.84,
+    "total_candidates_generated": 130050110.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 130050110.0,
+    "candidate_reason_distribution": {
+      "swap_DisjointPeople": {
+        "count": 60596920.0,
+        "share_of_reasons_pct": 46.5951
+      },
+      "swap_DurationMismatch": {
+        "count": 61811427.0,
+        "share_of_reasons_pct": 47.5289
+      },
+      "swap_SlotConflict": {
+        "count": 2329274.0,
+        "share_of_reasons_pct": 1.7911
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3075263.0,
+        "share_of_reasons_pct": 2.3647
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0077
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 1974417.0,
+        "share_of_reasons_pct": 1.5182
+      },
+      "shift_SlotConflict": {
+        "count": 61834.0,
+        "share_of_reasons_pct": 0.0475
+      },
+      "shift_InvalidBounds": {
+        "count": 186012.0,
+        "share_of_reasons_pct": 0.143
+      },
+      "shift_accepted": {
+        "count": 4963.0,
+        "share_of_reasons_pct": 0.0038
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.84,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 729.84,
+      "iter_final_current_total": 389.84,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 34.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 799.84,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 3189.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 1892.0,
+      "eval_sum_soft_delta": 42796.0,
+      "eval_sum_custom_timing_delta": -36.17,
+      "eval_sum_custom_order_delta": -80.1,
+      "eval_sum_objective_delta": 429735.73,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 1892,
+        "[SFreePeriodsConstraint_64]->+1.00": 1684,
+        "[SFreePeriodsConstraint_64]->+2.00": 1221,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 899,
+        "[SFreePeriodsConstraint_64]->+3.00": 386,
+        "[SFreePeriodsConstraint_64]->-1.00": 369,
+        "[SFreePeriodsConstraint_18]->+100.00": 226,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 128,
+        "[SFreePeriodsConstraint_64]->+4.00": 122,
+        "[SFreePeriodsConstraint_64]->-2.00": 109
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_002748",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T00:27:49.096114",
+    "time_elapsed_minutes": 17.8,
+    "final_objective_cost": 719.6,
+    "custom_penalty": 389.6,
+    "total_candidates_generated": 132056494.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 132056494.0,
+    "candidate_reason_distribution": {
+      "swap_DisjointPeople": {
+        "count": 61585254.0,
+        "share_of_reasons_pct": 46.6355
+      },
+      "swap_DurationMismatch": {
+        "count": 62690816.0,
+        "share_of_reasons_pct": 47.4727
+      },
+      "swap_SlotConflict": {
+        "count": 2365429.0,
+        "share_of_reasons_pct": 1.7912
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3129130.0,
+        "share_of_reasons_pct": 2.3695
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0076
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 2016048.0,
+        "share_of_reasons_pct": 1.5267
+      },
+      "shift_SlotConflict": {
+        "count": 63212.0,
+        "share_of_reasons_pct": 0.0479
+      },
+      "shift_InvalidBounds": {
+        "count": 191604.0,
+        "share_of_reasons_pct": 0.1451
+      },
+      "shift_accepted": {
+        "count": 5001.0,
+        "share_of_reasons_pct": 0.0038
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.6,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 719.6,
+      "iter_final_current_total": 389.6,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 33.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 719.6,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 3149.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 2003.0,
+      "eval_sum_soft_delta": 20599.0,
+      "eval_sum_custom_timing_delta": -5.96,
+      "eval_sum_custom_order_delta": -26.4,
+      "eval_sum_objective_delta": 207960.64,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 2003,
+        "[SFreePeriodsConstraint_64]->+1.00": 1717,
+        "[SFreePeriodsConstraint_64]->+2.00": 1154,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 1050,
+        "[SFreePeriodsConstraint_64]->-1.00": 405,
+        "[SFreePeriodsConstraint_64]->+3.00": 382,
+        "[SFreePeriodsConstraint_64]->-2.00": 162,
+        "[SFreePeriodsConstraint_64]->+4.00": 118,
+        "[SFreePeriodsConstraint_18]->+100.00": 84,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 35
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_004535",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T00:45:35.510073",
+    "time_elapsed_minutes": 17.8,
+    "final_objective_cost": 699.84,
+    "custom_penalty": 389.84,
+    "total_candidates_generated": 133705579.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 133705579.0,
+    "candidate_reason_distribution": {
+      "swap_DurationMismatch": {
+        "count": 63662058.0,
+        "share_of_reasons_pct": 47.6136
+      },
+      "swap_DisjointPeople": {
+        "count": 62168617.0,
+        "share_of_reasons_pct": 46.4967
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3155795.0,
+        "share_of_reasons_pct": 2.3603
+      },
+      "swap_SlotConflict": {
+        "count": 2392281.0,
+        "share_of_reasons_pct": 1.7892
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0075
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 2053032.0,
+        "share_of_reasons_pct": 1.5355
+      },
+      "shift_InvalidBounds": {
+        "count": 194424.0,
+        "share_of_reasons_pct": 0.1454
+      },
+      "shift_SlotConflict": {
+        "count": 64342.0,
+        "share_of_reasons_pct": 0.0481
+      },
+      "shift_accepted": {
+        "count": 5030.0,
+        "share_of_reasons_pct": 0.0038
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.84,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 699.84,
+      "iter_final_current_total": 389.84,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 31.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 699.84,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 3089.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 1978.0,
+      "eval_sum_soft_delta": 42050.0,
+      "eval_sum_custom_timing_delta": -32.1,
+      "eval_sum_custom_order_delta": -77.1,
+      "eval_sum_objective_delta": 422368.8,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 1978,
+        "[SFreePeriodsConstraint_64]->+1.00": 1838,
+        "[SFreePeriodsConstraint_64]->+2.00": 1228,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 921,
+        "[SFreePeriodsConstraint_64]->+3.00": 426,
+        "[SFreePeriodsConstraint_64]->-1.00": 266,
+        "[SFreePeriodsConstraint_18]->+100.00": 222,
+        "[SFreePeriodsConstraint_64]->+4.00": 151,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 136,
+        "[SFreePeriodsConstraint_64]->-2.00": 86
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_010329",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T01:03:29.777097",
+    "time_elapsed_minutes": 17.9,
+    "final_objective_cost": 729.6,
+    "custom_penalty": 389.6,
+    "total_candidates_generated": 132956155.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 132956155.0,
+    "candidate_reason_distribution": {
+      "swap_DisjointPeople": {
+        "count": 61976810.0,
+        "share_of_reasons_pct": 46.6145
+      },
+      "swap_DurationMismatch": {
+        "count": 63107358.0,
+        "share_of_reasons_pct": 47.4648
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3144539.0,
+        "share_of_reasons_pct": 2.3651
+      },
+      "swap_SlotConflict": {
+        "count": 2381663.0,
+        "share_of_reasons_pct": 1.7913
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0075
+      },
+      "shift_SlotConflict": {
+        "count": 64861.0,
+        "share_of_reasons_pct": 0.0488
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 2071335.0,
+        "share_of_reasons_pct": 1.5579
+      },
+      "shift_accepted": {
+        "count": 5075.0,
+        "share_of_reasons_pct": 0.0038
+      },
+      "shift_InvalidBounds": {
+        "count": 194514.0,
+        "share_of_reasons_pct": 0.1463
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.6,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 729.6,
+      "iter_final_current_total": 389.6,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 34.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 729.6,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 2779.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 1969.0,
+      "eval_sum_soft_delta": 21160.0,
+      "eval_sum_custom_timing_delta": -5.78,
+      "eval_sum_custom_order_delta": -27.9,
+      "eval_sum_objective_delta": 213535.32,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 1969,
+        "[SFreePeriodsConstraint_64]->+1.00": 1603,
+        "[SFreePeriodsConstraint_64]->+2.00": 1130,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 1095,
+        "[SFreePeriodsConstraint_64]->-1.00": 446,
+        "[SFreePeriodsConstraint_64]->+3.00": 436,
+        "[SFreePeriodsConstraint_64]->-2.00": 130,
+        "[SFreePeriodsConstraint_64]->+4.00": 104,
+        "[SFreePeriodsConstraint_18]->+100.00": 92,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 43
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_012129",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T01:21:29.369481",
+    "time_elapsed_minutes": 18.0,
+    "final_objective_cost": 689.6,
+    "custom_penalty": 389.6,
+    "total_candidates_generated": 132297136.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 132297136.0,
+    "candidate_reason_distribution": {
+      "swap_DurationMismatch": {
+        "count": 63015540.0,
+        "share_of_reasons_pct": 47.6318
+      },
+      "swap_DisjointPeople": {
+        "count": 61493129.0,
+        "share_of_reasons_pct": 46.4811
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3120741.0,
+        "share_of_reasons_pct": 2.3589
+      },
+      "swap_SlotConflict": {
+        "count": 2361572.0,
+        "share_of_reasons_pct": 1.7851
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0076
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 2034604.0,
+        "share_of_reasons_pct": 1.5379
+      },
+      "shift_SlotConflict": {
+        "count": 63758.0,
+        "share_of_reasons_pct": 0.0482
+      },
+      "shift_InvalidBounds": {
+        "count": 192762.0,
+        "share_of_reasons_pct": 0.1457
+      },
+      "shift_accepted": {
+        "count": 5030.0,
+        "share_of_reasons_pct": 0.0038
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.6,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 689.6,
+      "iter_final_current_total": 389.6,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 30.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 719.6,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 2439.27,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 1995.0,
+      "eval_sum_soft_delta": 18384.0,
+      "eval_sum_custom_timing_delta": -4.86,
+      "eval_sum_custom_order_delta": -25.5,
+      "eval_sum_objective_delta": 185804.64,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 1995,
+        "[SFreePeriodsConstraint_64]->+1.00": 1573,
+        "[SFreePeriodsConstraint_64]->+2.00": 1117,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 960,
+        "[SFreePeriodsConstraint_64]->-1.00": 531,
+        "[SFreePeriodsConstraint_64]->+3.00": 352,
+        "[SFreePeriodsConstraint_64]->-2.00": 202,
+        "[SFreePeriodsConstraint_18]->+100.00": 85,
+        "[SFreePeriodsConstraint_64]->+4.00": 62,
+        "[SMinNofHoursPerDayConstraint_15]->-6.00": 47
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_013950",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T01:39:51.160424",
+    "time_elapsed_minutes": 18.3,
+    "final_objective_cost": 1049.6,
+    "custom_penalty": 389.6,
+    "total_candidates_generated": 132742687.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 132742687.0,
+    "candidate_reason_distribution": {
+      "swap_DisjointPeople": {
+        "count": 61791226.0,
+        "share_of_reasons_pct": 46.5496
+      },
+      "swap_DurationMismatch": {
+        "count": 63119167.0,
+        "share_of_reasons_pct": 47.55
+      },
+      "swap_SlotConflict": {
+        "count": 2362596.0,
+        "share_of_reasons_pct": 1.7798
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3141022.0,
+        "share_of_reasons_pct": 2.3662
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0075
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 2054170.0,
+        "share_of_reasons_pct": 1.5475
+      },
+      "shift_SlotConflict": {
+        "count": 64374.0,
+        "share_of_reasons_pct": 0.0485
+      },
+      "shift_InvalidBounds": {
+        "count": 195084.0,
+        "share_of_reasons_pct": 0.147
+      },
+      "shift_accepted": {
+        "count": 5048.0,
+        "share_of_reasons_pct": 0.0038
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.6,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 1049.6,
+      "iter_final_current_total": 389.6,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 66.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 1049.6,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 3159.52,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 2006.0,
+      "eval_sum_soft_delta": 26863.0,
+      "eval_sum_custom_timing_delta": -10.46,
+      "eval_sum_custom_order_delta": -49.2,
+      "eval_sum_objective_delta": 270576.34,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 2006,
+        "[SFreePeriodsConstraint_64]->+1.00": 1308,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 958,
+        "[SFreePeriodsConstraint_64]->+2.00": 834,
+        "[SFreePeriodsConstraint_64]->-1.00": 811,
+        "[SFreePeriodsConstraint_64]->-2.00": 308,
+        "[SFreePeriodsConstraint_64]->+3.00": 293,
+        "[SFreePeriodsConstraint_18]->+100.00": 147,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 70,
+        "[SFreePeriodsConstraint_64]->-3.00": 61
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_015831",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T01:58:32.106025",
+    "time_elapsed_minutes": 18.7,
+    "final_objective_cost": 1189.6,
+    "custom_penalty": 389.6,
+    "total_candidates_generated": 132001171.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 132001171.0,
+    "candidate_reason_distribution": {
+      "swap_DurationMismatch": {
+        "count": 62639512.0,
+        "share_of_reasons_pct": 47.4538
+      },
+      "swap_DisjointPeople": {
+        "count": 61499407.0,
+        "share_of_reasons_pct": 46.59
+      },
+      "swap_SlotConflict": {
+        "count": 2339362.0,
+        "share_of_reasons_pct": 1.7722
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3126568.0,
+        "share_of_reasons_pct": 2.3686
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0076
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 2113825.0,
+        "share_of_reasons_pct": 1.6014
+      },
+      "shift_SlotConflict": {
+        "count": 66271.0,
+        "share_of_reasons_pct": 0.0502
+      },
+      "shift_accepted": {
+        "count": 5028.0,
+        "share_of_reasons_pct": 0.0038
+      },
+      "shift_InvalidBounds": {
+        "count": 201198.0,
+        "share_of_reasons_pct": 0.1524
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.6,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 1189.6,
+      "iter_final_current_total": 389.6,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 80.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 2249.3,
+      "eval_min_weighted_penalty": 689.84,
+      "eval_max_weighted_penalty": 3059.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 2105.0,
+      "eval_sum_soft_delta": 16218.0,
+      "eval_sum_custom_timing_delta": -2.3,
+      "eval_sum_custom_order_delta": -31.2,
+      "eval_sum_objective_delta": 164251.5,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 2105,
+        "[SFreePeriodsConstraint_64]->+1.00": 1236,
+        "[SFreePeriodsConstraint_64]->-1.00": 1006,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 824,
+        "[SFreePeriodsConstraint_64]->+2.00": 721,
+        "[SFreePeriodsConstraint_64]->-2.00": 406,
+        "[SFreePeriodsConstraint_64]->+3.00": 225,
+        "[SMinNofHoursPerDayConstraint_15]->-6.00": 178,
+        "[SFreePeriodsConstraint_64]->-3.00": 107,
+        "[SFreePeriodsConstraint_18]->+100.00": 103
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_021719",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T02:17:19.819056",
+    "time_elapsed_minutes": 18.8,
+    "final_objective_cost": 1479.6,
+    "custom_penalty": 389.6,
+    "total_candidates_generated": 135537176.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 135537176.0,
+    "candidate_reason_distribution": {
+      "swap_DurationMismatch": {
+        "count": 64400915.0,
+        "share_of_reasons_pct": 47.5153
+      },
+      "swap_DisjointPeople": {
+        "count": 63191644.0,
+        "share_of_reasons_pct": 46.6231
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3205926.0,
+        "share_of_reasons_pct": 2.3653
+      },
+      "swap_SlotConflict": {
+        "count": 2403449.0,
+        "share_of_reasons_pct": 1.7733
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0074
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 2062025.0,
+        "share_of_reasons_pct": 1.5214
+      },
+      "shift_SlotConflict": {
+        "count": 64609.0,
+        "share_of_reasons_pct": 0.0477
+      },
+      "shift_accepted": {
+        "count": 5024.0,
+        "share_of_reasons_pct": 0.0037
+      },
+      "shift_InvalidBounds": {
+        "count": 193584.0,
+        "share_of_reasons_pct": 0.1428
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.6,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 1479.6,
+      "iter_final_current_total": 389.6,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 109.0,
+      "eval_last_hard_penalty": 1.0,
+      "eval_last_weighted_penalty": 1489.6,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 2579.27,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 2187.0,
+      "eval_sum_soft_delta": 13527.0,
+      "eval_sum_custom_timing_delta": -0.06,
+      "eval_sum_custom_order_delta": -27.3,
+      "eval_sum_objective_delta": 137429.64,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 2187,
+        "[SFreePeriodsConstraint_64]->+1.00": 1155,
+        "[SFreePeriodsConstraint_64]->-1.00": 894,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 840,
+        "[SFreePeriodsConstraint_64]->+2.00": 684,
+        "[SFreePeriodsConstraint_64]->-2.00": 520,
+        "[SMinNofHoursPerDayConstraint_15]->-6.00": 287,
+        "[SFreePeriodsConstraint_64]->+3.00": 242,
+        "[SFreePeriodsConstraint_64]->-3.00": 145,
+        "[SFreePeriodsConstraint_18]->+100.00": 91
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_022923",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T02:29:23.583106",
+    "time_elapsed_minutes": 12.1,
+    "final_objective_cost": 659.84,
+    "custom_penalty": 389.84,
+    "total_candidates_generated": 141076001.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 141076001.0,
+    "candidate_reason_distribution": {
+      "swap_DisjointPeople": {
+        "count": 67069942.0,
+        "share_of_reasons_pct": 47.5417
+      },
+      "swap_DurationMismatch": {
+        "count": 67009074.0,
+        "share_of_reasons_pct": 47.4986
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3335563.0,
+        "share_of_reasons_pct": 2.3644
+      },
+      "swap_SlotConflict": {
+        "count": 2582606.0,
+        "share_of_reasons_pct": 1.8306
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0071
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 941737.0,
+        "share_of_reasons_pct": 0.6675
+      },
+      "shift_accepted": {
+        "count": 6000.0,
+        "share_of_reasons_pct": 0.0043
+      },
+      "shift_InvalidBounds": {
+        "count": 85830.0,
+        "share_of_reasons_pct": 0.0608
+      },
+      "shift_SlotConflict": {
+        "count": 29497.0,
+        "share_of_reasons_pct": 0.0209
+      },
+      "swap_TabuList": {
+        "count": 5752.0,
+        "share_of_reasons_pct": 0.0041
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.84,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 659.84,
+      "iter_final_current_total": 389.84,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 27.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 659.84,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 2719.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 2579.0,
+      "eval_sum_soft_delta": 33394.0,
+      "eval_sum_custom_timing_delta": -31.42,
+      "eval_sum_custom_order_delta": -41.7,
+      "eval_sum_objective_delta": 336445.88,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 2579,
+        "[SFreePeriodsConstraint_64]->+1.00": 2522,
+        "[SFreePeriodsConstraint_64]->+2.00": 1731,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 976,
+        "[SFreePeriodsConstraint_64]->+3.00": 706,
+        "[SFreePeriodsConstraint_64]->+4.00": 218,
+        "[SFreePeriodsConstraint_18]->+100.00": 104,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 97,
+        "[SFreePeriodsConstraint_18]->+200.00": 35
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_025028",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T02:50:28.778968",
+    "time_elapsed_minutes": 21.1,
+    "final_objective_cost": 659.84,
+    "custom_penalty": 389.84,
+    "total_candidates_generated": 260556694.0,
+    "total_candidates_checked": 20000,
+    "total_candidate_eval_rows": 20000,
+    "reasons_total_sum": 260556694.0,
+    "candidate_reason_distribution": {
+      "swap_DurationMismatch": {
+        "count": 124267065.0,
+        "share_of_reasons_pct": 47.6929
+      },
+      "swap_SlotConflict": {
+        "count": 4786476.0,
+        "share_of_reasons_pct": 1.837
+      },
+      "swap_DisjointPeople": {
+        "count": 124221744.0,
+        "share_of_reasons_pct": 47.6755
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 6171985.0,
+        "share_of_reasons_pct": 2.3688
+      },
+      "swap_accepted": {
+        "count": 20000.0,
+        "share_of_reasons_pct": 0.0077
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 948894.0,
+        "share_of_reasons_pct": 0.3642
+      },
+      "shift_SlotConflict": {
+        "count": 29962.0,
+        "share_of_reasons_pct": 0.0115
+      },
+      "shift_InvalidBounds": {
+        "count": 89688.0,
+        "share_of_reasons_pct": 0.0344
+      },
+      "shift_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0038
+      },
+      "swap_TabuList": {
+        "count": 10880.0,
+        "share_of_reasons_pct": 0.0042
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.84,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 659.84,
+      "iter_final_current_total": 389.84,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 27.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 679.82,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 2719.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 4439.0,
+      "eval_sum_soft_delta": 41362.0,
+      "eval_sum_custom_timing_delta": -38.13,
+      "eval_sum_custom_order_delta": -39.9,
+      "eval_sum_objective_delta": 417980.97,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 4439,
+        "[SFreePeriodsConstraint_64]->+1.00": 4161,
+        "[SFreePeriodsConstraint_64]->+2.00": 2855,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 1374,
+        "[SFreePeriodsConstraint_64]->+3.00": 1221,
+        "[SFreePeriodsConstraint_64]->+4.00": 388,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 136,
+        "[SFreePeriodsConstraint_18]->+100.00": 102,
+        "[SFreePeriodsConstraint_18]->+200.00": 31
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_032958",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T03:29:58.528236",
+    "time_elapsed_minutes": 39.5,
+    "final_objective_cost": 659.84,
+    "custom_penalty": 389.84,
+    "total_candidates_generated": 510823316.0,
+    "total_candidates_checked": 40000,
+    "total_candidate_eval_rows": 40000,
+    "reasons_total_sum": 510823316.0,
+    "candidate_reason_distribution": {
+      "swap_DisjointPeople": {
+        "count": 243966560.0,
+        "share_of_reasons_pct": 47.7595
+      },
+      "swap_DurationMismatch": {
+        "count": 244080884.0,
+        "share_of_reasons_pct": 47.7819
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 12121747.0,
+        "share_of_reasons_pct": 2.373
+      },
+      "swap_SlotConflict": {
+        "count": 9395748.0,
+        "share_of_reasons_pct": 1.8393
+      },
+      "swap_accepted": {
+        "count": 39341.0,
+        "share_of_reasons_pct": 0.0077
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 1048673.0,
+        "share_of_reasons_pct": 0.2053
+      },
+      "shift_SlotConflict": {
+        "count": 33234.0,
+        "share_of_reasons_pct": 0.0065
+      },
+      "shift_InvalidBounds": {
+        "count": 95928.0,
+        "share_of_reasons_pct": 0.0188
+      },
+      "shift_accepted": {
+        "count": 20000.0,
+        "share_of_reasons_pct": 0.0039
+      },
+      "swap_TabuList": {
+        "count": 21201.0,
+        "share_of_reasons_pct": 0.0042
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.84,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 659.84,
+      "iter_final_current_total": 389.84,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 27.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 659.84,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 2719.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 8998.0,
+      "eval_sum_soft_delta": 73347.0,
+      "eval_sum_custom_timing_delta": -60.19,
+      "eval_sum_custom_order_delta": -58.2,
+      "eval_sum_objective_delta": 742349.61,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 8998,
+        "[SFreePeriodsConstraint_64]->+1.00": 8487,
+        "[SFreePeriodsConstraint_64]->+2.00": 5608,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 2634,
+        "[SFreePeriodsConstraint_64]->+3.00": 2524,
+        "[SFreePeriodsConstraint_64]->+4.00": 767,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 225,
+        "[SFreePeriodsConstraint_18]->+100.00": 143,
+        "[SFreePeriodsConstraint_18]->+200.00": 51
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_034211",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T03:42:11.717995",
+    "time_elapsed_minutes": 12.2,
+    "final_objective_cost": 659.84,
+    "custom_penalty": 389.84,
+    "total_candidates_generated": 142134271.0,
+    "total_candidates_checked": 10000,
+    "total_candidate_eval_rows": 10000,
+    "reasons_total_sum": 142134271.0,
+    "candidate_reason_distribution": {
+      "swap_DisjointPeople": {
+        "count": 67468569.0,
+        "share_of_reasons_pct": 47.4682
+      },
+      "swap_DurationMismatch": {
+        "count": 67658002.0,
+        "share_of_reasons_pct": 47.6015
+      },
+      "swap_SlotConflict": {
+        "count": 2599842.0,
+        "share_of_reasons_pct": 1.8291
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 3354815.0,
+        "share_of_reasons_pct": 2.3603
+      },
+      "swap_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.007
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 915434.0,
+        "share_of_reasons_pct": 0.6441
+      },
+      "shift_SlotConflict": {
+        "count": 28806.0,
+        "share_of_reasons_pct": 0.0203
+      },
+      "shift_InvalidBounds": {
+        "count": 86958.0,
+        "share_of_reasons_pct": 0.0612
+      },
+      "shift_accepted": {
+        "count": 6000.0,
+        "share_of_reasons_pct": 0.0042
+      },
+      "swap_TabuList": {
+        "count": 5845.0,
+        "share_of_reasons_pct": 0.0041
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.84,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 659.84,
+      "iter_final_current_total": 389.84,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 27.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 659.84,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 2719.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 2573.0,
+      "eval_sum_soft_delta": 34494.0,
+      "eval_sum_custom_timing_delta": -32.73,
+      "eval_sum_custom_order_delta": -44.7,
+      "eval_sum_objective_delta": 347435.57,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 2573,
+        "[SFreePeriodsConstraint_64]->+1.00": 2502,
+        "[SFreePeriodsConstraint_64]->+2.00": 1721,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 1001,
+        "[SFreePeriodsConstraint_64]->+3.00": 680,
+        "[SFreePeriodsConstraint_64]->+4.00": 219,
+        "[SFreePeriodsConstraint_18]->+100.00": 113,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 94,
+        "[SFreePeriodsConstraint_18]->+200.00": 36
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_040316",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T04:03:16.572597",
+    "time_elapsed_minutes": 21.1,
+    "final_objective_cost": 659.84,
+    "custom_penalty": 389.84,
+    "total_candidates_generated": 259699616.0,
+    "total_candidates_checked": 20000,
+    "total_candidate_eval_rows": 20000,
+    "reasons_total_sum": 259699616.0,
+    "candidate_reason_distribution": {
+      "swap_DisjointPeople": {
+        "count": 123941840.0,
+        "share_of_reasons_pct": 47.7251
+      },
+      "swap_DurationMismatch": {
+        "count": 123673365.0,
+        "share_of_reasons_pct": 47.6217
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 6164670.0,
+        "share_of_reasons_pct": 2.3738
+      },
+      "swap_SlotConflict": {
+        "count": 4770404.0,
+        "share_of_reasons_pct": 1.8369
+      },
+      "swap_accepted": {
+        "count": 20000.0,
+        "share_of_reasons_pct": 0.0077
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 986918.0,
+        "share_of_reasons_pct": 0.38
+      },
+      "shift_SlotConflict": {
+        "count": 31062.0,
+        "share_of_reasons_pct": 0.012
+      },
+      "shift_InvalidBounds": {
+        "count": 90606.0,
+        "share_of_reasons_pct": 0.0349
+      },
+      "shift_accepted": {
+        "count": 10000.0,
+        "share_of_reasons_pct": 0.0039
+      },
+      "swap_TabuList": {
+        "count": 10751.0,
+        "share_of_reasons_pct": 0.0041
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.84,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 659.84,
+      "iter_final_current_total": 389.84,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 27.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 659.84,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 2719.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 4154.0,
+      "eval_sum_soft_delta": 46828.0,
+      "eval_sum_custom_timing_delta": -43.71,
+      "eval_sum_custom_order_delta": -51.3,
+      "eval_sum_objective_delta": 472338.99,
+      "eval_top_affected_constraints": {
+        "[SFreePeriodsConstraint_64]->+1.00": 4242,
+        "[HSpreadDD]->+1.00": 4154,
+        "[SFreePeriodsConstraint_64]->+2.00": 2871,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 1443,
+        "[SFreePeriodsConstraint_64]->+3.00": 1222,
+        "[SFreePeriodsConstraint_64]->+4.00": 401,
+        "[SFreePeriodsConstraint_18]->+100.00": 127,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 118,
+        "[SFreePeriodsConstraint_18]->+200.00": 44
+      }
+    },
+    "warnings": []
+  },
+  {
+    "run_folder": "diagnostics/Italy_20261203_044252",
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-03T04:42:53.325083",
+    "time_elapsed_minutes": 39.6,
+    "final_objective_cost": 659.84,
+    "custom_penalty": 389.84,
+    "total_candidates_generated": 512919650.0,
+    "total_candidates_checked": 40000,
+    "total_candidate_eval_rows": 40000,
+    "reasons_total_sum": 512919650.0,
+    "candidate_reason_distribution": {
+      "swap_DurationMismatch": {
+        "count": 245160955.0,
+        "share_of_reasons_pct": 47.7971
+      },
+      "swap_DisjointPeople": {
+        "count": 244917359.0,
+        "share_of_reasons_pct": 47.7497
+      },
+      "swap_XHSTT-Constraint": {
+        "count": 12170554.0,
+        "share_of_reasons_pct": 2.3728
+      },
+      "swap_SlotConflict": {
+        "count": 9435237.0,
+        "share_of_reasons_pct": 1.8395
+      },
+      "swap_accepted": {
+        "count": 39193.0,
+        "share_of_reasons_pct": 0.0076
+      },
+      "shift_XHSTT-Constraint": {
+        "count": 1029237.0,
+        "share_of_reasons_pct": 0.2007
+      },
+      "shift_SlotConflict": {
+        "count": 32602.0,
+        "share_of_reasons_pct": 0.0064
+      },
+      "shift_InvalidBounds": {
+        "count": 93150.0,
+        "share_of_reasons_pct": 0.0182
+      },
+      "shift_accepted": {
+        "count": 20000.0,
+        "share_of_reasons_pct": 0.0039
+      },
+      "swap_TabuList": {
+        "count": 21363.0,
+        "share_of_reasons_pct": 0.0042
+      }
+    },
+    "cost_breakdown": {
+      "summary_starting_custom_penalty": 389.84,
+      "summary_ending_custom_penalty": 389.84,
+      "summary_starting_weighted_objective_penalty": 659.84,
+      "summary_ending_weighted_objective_penalty": 659.84,
+      "iter_final_current_total": 389.84,
+      "iter_final_best_custom_total": 389.84,
+      "iter_final_current_hard": 0.0,
+      "iter_final_current_soft": 27.0,
+      "eval_last_hard_penalty": 0.0,
+      "eval_last_weighted_penalty": 679.82,
+      "eval_min_weighted_penalty": 659.84,
+      "eval_max_weighted_penalty": 2719.54,
+      "eval_min_hard_penalty": 0.0,
+      "eval_max_hard_penalty": 1.0,
+      "eval_sum_hard_delta": 9025.0,
+      "eval_sum_soft_delta": 72223.0,
+      "eval_sum_custom_timing_delta": -59.73,
+      "eval_sum_custom_order_delta": -56.7,
+      "eval_sum_objective_delta": 731138.57,
+      "eval_top_affected_constraints": {
+        "[HSpreadDD]->+1.00": 9025,
+        "[SFreePeriodsConstraint_64]->+1.00": 8464,
+        "[SFreePeriodsConstraint_64]->+2.00": 5567,
+        "[SMinNofHoursPerDayConstraint_15]->+6.00": 2627,
+        "[SFreePeriodsConstraint_64]->+3.00": 2481,
+        "[SFreePeriodsConstraint_64]->+4.00": 817,
+        "[SMinNofHoursPerDayConstraint_15]->+12.00": 221,
+        "[SFreePeriodsConstraint_18]->+100.00": 143,
+        "[SFreePeriodsConstraint_18]->+200.00": 46
+      }
+    },
+    "warnings": []
+  }
+]

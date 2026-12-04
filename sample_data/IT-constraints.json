@@ -1,0 +1,1833 @@
+{
+  "AssignTime": [
+    {
+      "Name": "AssignTimes_1",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_AllEvents",
+            "gr_DD-Events"
+          ]
+        }
+      ]
+    }
+  ],
+  "SplitEvents": [
+    {
+      "Name": "SplitEventsConstraint_1",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_AllEvents"
+          ]
+        }
+      ],
+      "MinimumDuration": 1,
+      "MaximumDuration": 999,
+      "MinimumAmount": 1,
+      "MaximumAmount": 1
+    }
+  ],
+  "PreferTimes": [
+    {
+      "Name": "PreferredTimes_2",
+      "Required": true,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_AllEvents"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_TimesDurationTwo"
+      ],
+      "Duration": 2
+    },
+    {
+      "Name": "PreferredTimes_3",
+      "Required": true,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_AllEvents"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_TimesDurationThree"
+      ],
+      "Duration": 3
+    },
+    {
+      "Name": "PreferredTimes_4",
+      "Required": true,
+      "Weight": "2",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_AllEvents"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_TimesDurationFour"
+      ],
+      "Duration": 4
+    }
+  ],
+  "LinkEvents": [],
+  "SpreadEvents": [
+    {
+      "Name": "SpreadEvents_3",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_AR-3A",
+            "gr_AR-3B",
+            "gr_AR-3C",
+            "gr_AR-3D",
+            "gr_AR-3E",
+            "gr_AR-3F",
+            "gr_AR-3G",
+            "gr_AR-3H",
+            "gr_AR-3I",
+            "gr_CAL-1D",
+            "gr_CAL-2D",
+            "gr_CAL-3D",
+            "gr_DN1-1A",
+            "gr_DN1-1G",
+            "gr_DN1-3A",
+            "gr_DN1-3H",
+            "gr_DN2-1F",
+            "gr_DN2-2F",
+            "gr_DN2-2H",
+            "gr_DN2-3F",
+            "gr_FL-1A",
+            "gr_FL-1B",
+            "gr_FL-1C",
+            "gr_FL-1D",
+            "gr_FL-1E",
+            "gr_FL-1F",
+            "gr_FL-1G",
+            "gr_FL-2A",
+            "gr_FL-2B",
+            "gr_FL-2C",
+            "gr_FL-2D",
+            "gr_FL-2E",
+            "gr_FL-2F",
+            "gr_FL-2G",
+            "gr_FL-2H",
+            "gr_FL-3A",
+            "gr_FL-3B",
+            "gr_FL-3C",
+            "gr_FL-3D",
+            "gr_FL-3E",
+            "gr_FL-3F",
+            "gr_FL-3G",
+            "gr_FL-3H",
+            "gr_FL-3I",
+            "gr_FL-4D",
+            "gr_FL-5D",
+            "gr_FR-4D",
+            "gr_FR-5B",
+            "gr_FR-5G",
+            "gr_GL-1B",
+            "gr_GL-2B",
+            "gr_GL-3B",
+            "gr_GR-1E",
+            "gr_GR-2E",
+            "gr_GR-3E",
+            "gr_IN-1E",
+            "gr_IN-3A",
+            "gr_IN-3B",
+            "gr_IN-4A",
+            "gr_IN-4C",
+            "gr_IN-4F",
+            "gr_IN-5A",
+            "gr_IN-5D",
+            "gr_IN-5E",
+            "gr_IN-5F",
+            "gr_IT-1A",
+            "gr_IT-1C",
+            "gr_IT-1F",
+            "gr_IT-1G",
+            "gr_IT-2C",
+            "gr_IT-2E",
+            "gr_IT-2F",
+            "gr_IT-2G",
+            "gr_IT-3A",
+            "gr_IT-3C",
+            "gr_IT-3E",
+            "gr_IT-3F",
+            "gr_IT-3G",
+            "gr_IT-3H",
+            "gr_IT-3I",
+            "gr_IT-4F",
+            "gr_LG-1A",
+            "gr_LG-1C",
+            "gr_LG-1D",
+            "gr_LG-1F",
+            "gr_LG-1G",
+            "gr_LG-2C",
+            "gr_LG-2D",
+            "gr_LG-2G",
+            "gr_LG-2H",
+            "gr_LG-3A",
+            "gr_LG-3C",
+            "gr_LG-3D",
+            "gr_LG-3F",
+            "gr_LG-3G",
+            "gr_LG-3I",
+            "gr_LI-1B",
+            "gr_LI-1D",
+            "gr_LI-2B",
+            "gr_LI-2D",
+            "gr_LI-3B",
+            "gr_LI-3D",
+            "gr_LT-2A",
+            "gr_LT-2F",
+            "gr_LT-3F",
+            "gr_LT-3H",
+            "gr_LT-4A",
+            "gr_LT-4B",
+            "gr_LT-4C",
+            "gr_LT-4D",
+            "gr_LT-4E",
+            "gr_LT-4G",
+            "gr_LT-5A",
+            "gr_LT-5B",
+            "gr_LT-5C",
+            "gr_LT-5D",
+            "gr_LT-5E",
+            "gr_LT-5F",
+            "gr_LT-5G",
+            "gr_MOF-1B",
+            "gr_MOF-1C",
+            "gr_MOF-2B",
+            "gr_MOF-3B",
+            "gr_MOF-4A",
+            "gr_MT-1E",
+            "gr_MT-2A",
+            "gr_MT-2C",
+            "gr_MT-2E",
+            "gr_MT-2G",
+            "gr_MT-3C",
+            "gr_MT-3E",
+            "gr_MT-3G",
+            "gr_MT-3I",
+            "gr_MT-4B",
+            "gr_MT-4C",
+            "gr_MT-4E",
+            "gr_MT-4F",
+            "gr_MT-4G",
+            "gr_MT-5A",
+            "gr_MT-5B",
+            "gr_MT-5C",
+            "gr_MT-5E",
+            "gr_MT-5F",
+            "gr_MT-5G",
+            "gr_RE-1B",
+            "gr_RE-2B",
+            "gr_RE-2D",
+            "gr_RE-3A",
+            "gr_RE-3B",
+            "gr_RE-3I",
+            "gr_SAT-2G",
+            "gr_SAT-4B",
+            "gr_SAT-4E",
+            "gr_SAT-4G",
+            "gr_SAT-5C",
+            "gr_SC-1A",
+            "gr_SC-1C",
+            "gr_SC-1D",
+            "gr_SC-1E",
+            "gr_SC-1F",
+            "gr_SC-1G",
+            "gr_SC-2A",
+            "gr_SC-2C",
+            "gr_SC-2E",
+            "gr_SC-2F",
+            "gr_SC-2G",
+            "gr_SC-2H",
+            "gr_SC-3C",
+            "gr_SC-3D",
+            "gr_SC-3E",
+            "gr_SC-3F",
+            "gr_SC-3H",
+            "gr_TEL-1E",
+            "gr_TEL-2A",
+            "gr_TEL-2H",
+            "gr_UK-1G",
+            "gr_UK-2G",
+            "gr_UK-2H",
+            "gr_UK-3A",
+            "gr_UK-3B",
+            "gr_UK-3C",
+            "gr_UK-3D",
+            "gr_UK-3E",
+            "gr_UK-3F",
+            "gr_UK-3G",
+            "gr_UK-3H",
+            "gr_UK-3I",
+            "gr_UK-4C",
+            "gr_UK-4D",
+            "gr_UK-4E",
+            "gr_UK-4F",
+            "gr_UK-4G",
+            "gr_UK-5A",
+            "gr_UK-5B",
+            "gr_UK-5C",
+            "gr_UK-5D",
+            "gr_UK-5E",
+            "gr_UK-5F",
+            "gr_UK-5G"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_fr",
+        "gr_mo",
+        "gr_sa",
+        "gr_th",
+        "gr_tu",
+        "gr_we"
+      ],
+      "Minimum": 0,
+      "Maximum": 1
+    },
+    {
+      "Name": "SpreadDD",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_DD-Events"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_fr_1",
+        "gr_fr_2",
+        "gr_fr_3",
+        "gr_fr_4",
+        "gr_fr_5",
+        "gr_mo_1",
+        "gr_mo_2",
+        "gr_mo_3",
+        "gr_mo_4",
+        "gr_mo_5",
+        "gr_sa_1",
+        "gr_sa_2",
+        "gr_sa_3",
+        "gr_sa_4",
+        "gr_sa_5",
+        "gr_th_1",
+        "gr_th_2",
+        "gr_th_3",
+        "gr_th_4",
+        "gr_th_5",
+        "gr_tu_1",
+        "gr_tu_2",
+        "gr_tu_3",
+        "gr_tu_4",
+        "gr_tu_5",
+        "gr_we_1",
+        "gr_we_2",
+        "gr_we_3",
+        "gr_we_4",
+        "gr_we_5"
+      ],
+      "Minimum": 1,
+      "Maximum": 99
+    }
+  ],
+  "DistributeSplitEvents": [],
+  "AvoidClashes": [
+    {
+      "Name": "NoResourceClashes_4",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "gr_Classes",
+            "gr_Teachers"
+          ]
+        }
+      ]
+    }
+  ],
+  "AvoidUnavailableTimes": [
+    {
+      "Name": "AvoidUnavailableTimes_5",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "armigna"
+          ]
+        }
+      ],
+      "Times": [
+        "sa_1",
+        "sa_2",
+        "sa_3",
+        "sa_4",
+        "sa_5",
+        "sa_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_6",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "basilio"
+          ]
+        }
+      ],
+      "Times": [
+        "th_1",
+        "th_2",
+        "th_3",
+        "th_4",
+        "th_5",
+        "th_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_7",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "bochicc"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_8",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "briglia"
+          ]
+        }
+      ],
+      "Times": [
+        "mo_1",
+        "mo_2",
+        "mo_3",
+        "mo_4",
+        "mo_5",
+        "mo_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_9",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "buccico"
+          ]
+        }
+      ],
+      "Times": [
+        "sa_1",
+        "sa_2",
+        "sa_3",
+        "sa_4",
+        "sa_5",
+        "sa_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_10",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "califan"
+          ]
+        }
+      ],
+      "Times": [
+        "th_1",
+        "th_2",
+        "th_3",
+        "th_4",
+        "th_5",
+        "th_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_11",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "candeli"
+          ]
+        }
+      ],
+      "Times": [
+        "fr_1",
+        "fr_2",
+        "fr_3",
+        "fr_4",
+        "fr_5",
+        "fr_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_12",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "capoluo"
+          ]
+        }
+      ],
+      "Times": [
+        "sa_1",
+        "sa_2",
+        "sa_3",
+        "sa_4",
+        "sa_5",
+        "sa_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_13",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "cibarel"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_14",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "claps"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_15",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "colicig"
+          ]
+        }
+      ],
+      "Times": [
+        "sa_1",
+        "sa_2",
+        "sa_3",
+        "sa_4",
+        "sa_5",
+        "sa_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_16",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "corrado"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_17",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "cutrone"
+          ]
+        }
+      ],
+      "Times": [
+        "mo_1",
+        "mo_2",
+        "mo_3",
+        "mo_4",
+        "mo_5",
+        "mo_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_18",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "da_nom1"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_19",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "da_nom2"
+          ]
+        }
+      ],
+      "Times": [
+        "th_1",
+        "th_2",
+        "th_3",
+        "th_4",
+        "th_5",
+        "th_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_20",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "da_nom3"
+          ]
+        }
+      ],
+      "Times": [
+        "fr_1",
+        "fr_2",
+        "fr_3",
+        "fr_4",
+        "fr_5",
+        "fr_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_21",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "da_nom4"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_22",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "da_nom5"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_23",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "daiuto"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_24",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "di_melf"
+          ]
+        }
+      ],
+      "Times": [
+        "mo_1",
+        "mo_2",
+        "mo_3",
+        "mo_4",
+        "mo_5",
+        "mo_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_25",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "faggell"
+          ]
+        }
+      ],
+      "Times": [
+        "mo_1",
+        "mo_2",
+        "mo_3",
+        "mo_4",
+        "mo_5",
+        "mo_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_26",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "falasca"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_27",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "fatone"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_28",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "ferrara"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_29",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "galgano"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_30",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "galiani"
+          ]
+        }
+      ],
+      "Times": [
+        "th_1",
+        "th_2",
+        "th_3",
+        "th_4",
+        "th_5",
+        "th_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_31",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "garramo"
+          ]
+        }
+      ],
+      "Times": [
+        "mo_1",
+        "mo_2",
+        "mo_3",
+        "mo_4",
+        "mo_5",
+        "mo_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_32",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "gerardi"
+          ]
+        }
+      ],
+      "Times": [
+        "th_1",
+        "th_2",
+        "th_3",
+        "th_4",
+        "th_5",
+        "th_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_33",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "grazian"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_34",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "lioi"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_35",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "lisanti"
+          ]
+        }
+      ],
+      "Times": [
+        "fr_1",
+        "fr_2",
+        "fr_3",
+        "fr_4",
+        "fr_5",
+        "fr_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_36",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "longo"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_37",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "lorenzi"
+          ]
+        }
+      ],
+      "Times": [
+        "fr_1",
+        "fr_2",
+        "fr_3",
+        "fr_4",
+        "fr_5",
+        "fr_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_38",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "mancusi"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_39",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "martine"
+          ]
+        }
+      ],
+      "Times": [
+        "sa_1",
+        "sa_2",
+        "sa_3",
+        "sa_4",
+        "sa_5",
+        "sa_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_40",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "massabo"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_41",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "meccari"
+          ]
+        }
+      ],
+      "Times": [
+        "fr_4",
+        "fr_5",
+        "fr_6",
+        "sa_4",
+        "sa_5",
+        "sa_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_42",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "moffa"
+          ]
+        }
+      ],
+      "Times": [
+        "mo_1",
+        "mo_2",
+        "mo_3",
+        "mo_4",
+        "mo_5",
+        "mo_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_43",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "natale"
+          ]
+        }
+      ],
+      "Times": [
+        "sa_1",
+        "sa_2",
+        "sa_3",
+        "sa_4",
+        "sa_5",
+        "sa_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_44",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "nigri"
+          ]
+        }
+      ],
+      "Times": [
+        "sa_1",
+        "sa_2",
+        "sa_3",
+        "sa_4",
+        "sa_5",
+        "sa_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_45",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "nocera"
+          ]
+        }
+      ],
+      "Times": [
+        "fr_1",
+        "fr_2",
+        "fr_3",
+        "fr_4",
+        "fr_5",
+        "fr_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_46",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "oppido"
+          ]
+        }
+      ],
+      "Times": [
+        "fr_1",
+        "fr_2",
+        "fr_3",
+        "fr_4",
+        "fr_5",
+        "fr_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_47",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "piersan"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_48",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "pirolo"
+          ]
+        }
+      ],
+      "Times": [
+        "fr_1",
+        "fr_2",
+        "fr_3",
+        "fr_4",
+        "fr_5",
+        "fr_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_49",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "pucciar"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_50",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "ruggier"
+          ]
+        }
+      ],
+      "Times": [
+        "sa_1",
+        "sa_2",
+        "sa_3",
+        "sa_4",
+        "sa_5",
+        "sa_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_51",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "russo"
+          ]
+        }
+      ],
+      "Times": [
+        "mo_1",
+        "mo_2",
+        "mo_3",
+        "mo_4",
+        "mo_5",
+        "mo_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_52",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "salvato"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_53",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "sansone"
+          ]
+        }
+      ],
+      "Times": [
+        "th_1",
+        "th_2",
+        "th_3",
+        "th_4",
+        "th_5",
+        "th_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_54",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "sanza"
+          ]
+        }
+      ],
+      "Times": [
+        "mo_1",
+        "mo_2",
+        "mo_3",
+        "mo_4",
+        "mo_5",
+        "mo_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_55",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "satabel"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_56",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "scarano"
+          ]
+        }
+      ],
+      "Times": [
+        "fr_4",
+        "fr_5",
+        "fr_6",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_57",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "sprover"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_58",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "summa"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_59",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "telesca"
+          ]
+        }
+      ],
+      "Times": [
+        "mo_5",
+        "mo_6",
+        "sa_5",
+        "sa_6",
+        "th_1",
+        "th_2",
+        "th_3",
+        "th_4",
+        "th_5",
+        "th_6",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_60",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "torrio"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_61",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "valente"
+          ]
+        }
+      ],
+      "Times": [
+        "mo_1",
+        "mo_2",
+        "mo_3",
+        "mo_4",
+        "mo_5",
+        "mo_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_62",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "vietro"
+          ]
+        }
+      ],
+      "Times": [
+        "tu_1",
+        "tu_2",
+        "tu_3",
+        "tu_4",
+        "tu_5",
+        "tu_6"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_63",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "viscont"
+          ]
+        }
+      ],
+      "Times": [
+        "we_1",
+        "we_2",
+        "we_3",
+        "we_4",
+        "we_5",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "NoLessonAfterHourConstraint_65",
+      "Required": false,
+      "Weight": "3",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "gr_Classes"
+          ]
+        }
+      ],
+      "Times": [
+        "fr_6",
+        "mo_6",
+        "sa_6",
+        "th_6",
+        "tu_6",
+        "we_6"
+      ]
+    },
+    {
+      "Name": "NoLessonAfterHourConstraint_66",
+      "Required": false,
+      "Weight": "100",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "gr_Classes"
+          ]
+        }
+      ],
+      "Times": [
+        "sa_6"
+      ]
+    }
+  ],
+  "ClusterBusyTimes": [
+    {
+      "Name": "ClusterBusyTimesConstraint_1",
+      "Required": false,
+      "Weight": "100",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "gr_Classes"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_fr_1",
+        "gr_mo_1",
+        "gr_sa_1",
+        "gr_th_1",
+        "gr_tu_1",
+        "gr_we_1"
+      ],
+      "Minimum": 6,
+      "Maximum": 6
+    }
+  ],
+  "LimitIdleTimes": [
+    {
+      "Name": "FreePeriodsConstraint_18",
+      "Required": false,
+      "Weight": "100",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "gr_Classes"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_fr",
+        "gr_mo",
+        "gr_sa",
+        "gr_th",
+        "gr_tu",
+        "gr_we"
+      ],
+      "Minimum": 0,
+      "Maximum": 0
+    },
+    {
+      "Name": "FreePeriodsConstraint_64",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "gr_Teachers"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_fr",
+        "gr_mo",
+        "gr_sa",
+        "gr_th",
+        "gr_tu",
+        "gr_we"
+      ],
+      "Minimum": 0,
+      "Maximum": 0
+    }
+  ],
+  "LimitBusyTimes": [
+    {
+      "Name": "MinNofHoursPerDayConstraint_15",
+      "Required": false,
+      "Weight": "6",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "gr_Teachers"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_fr",
+        "gr_mo",
+        "gr_sa",
+        "gr_th",
+        "gr_tu",
+        "gr_we"
+      ],
+      "Minimum": 2,
+      "Maximum": 5
+    }
+  ]
+}
