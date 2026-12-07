@@ -1,0 +1,18 @@
+{
+    "dataset_name": "Hong Kong",
+    "timestamp": "2026-12-04T12:03:47.156657",
+    "run_options": {
+        "Soft/Custom Weight": 10,
+        "Total Iterations": 200,
+        "Acceptance Method": "Best Improvement",
+        "Starting Temperature": 0,
+        "Cooling Rate": 0,
+        "Maximum Candidates": 5
+    },
+    "total_candidates_generated": 59024235,
+    "starting_custom_penalty": 3876.42,
+    "ending_custom_penalty": 3875.02,
+    "starting_weighted_objective_penalty": 17836.42,
+    "ending_weighted_objective_penalty": 17835.02,
+    "time_elapsed_seconds": 556.4388
+}

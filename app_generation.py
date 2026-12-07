@@ -15,8 +15,6 @@ from app_constraints import *
 from collections import deque
 
 EPSILON = 1e-9
-SEED = 42
-random.seed(SEED)
 
 def check_slot(new_slot: TimeSlot,
                lesson: Lesson,

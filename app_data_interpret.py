@@ -41,6 +41,36 @@ def read_csv_rows(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(f))
 
 
+def read_csv_header(path: Path) -> set[str]:
+    with path.open("r", encoding="utf-8", newline="") as f:
+        header = next(csv.reader(f), [])
+    return {h.strip() for h in header}
+
+
+def find_run_directories(root_dir: Path) -> list[Path]:
+    """Find run directories via summary JSON, candidate_data.json, or run CSVs."""
+    run_dirs: set[Path] = set()
+
+    for path in root_dir.rglob("*"):
+        if not path.is_file():
+            continue
+        suffix = path.suffix.lower()
+        name_lower = path.name.lower()
+
+        if suffix == ".json" and (path.name == "candidate_data.json" or "summary" in name_lower):
+            run_dirs.add(path.parent)
+        elif suffix == ".csv":
+            header_set = read_csv_header(path)
+            if {"Iteration", "Current_Total", "Status"}.issubset(header_set) or {
+                "Iteration",
+                "CheckStatus",
+                "WeightedPenalty",
+            }.issubset(header_set):
+                run_dirs.add(path.parent)
+
+    return sorted(run_dirs)
+
+
 def locate_run_files(run_dir: Path) -> dict[str, Path | None]:
     """Find summary JSON, candidate_data.json, iteration CSV, and candidate eval CSV."""
     files: dict[str, Path | None] = {
@@ -64,10 +94,7 @@ def locate_run_files(run_dir: Path) -> dict[str, Path | None]:
                 files["summary_json"] = p
 
         elif p.suffix.lower() == ".csv":
-            with p.open("r", encoding="utf-8", newline="") as f:
-                header = next(csv.reader(f), [])
-            header_set = {h.strip() for h in header}
-
+            header_set = read_csv_header(p)
             if {"Iteration", "Current_Total", "Status"}.issubset(header_set):
                 files["iteration_csv"] = p
             elif {"Iteration", "CheckStatus", "WeightedPenalty"}.issubset(header_set):
@@ -93,8 +120,10 @@ def parse_constraints(raw_val: str | None) -> list[str]:
 
 def scrape_run(run_dir: Path) -> dict[str, Any]:
     located = locate_run_files(run_dir)
+    run_path = str(run_dir)
     record: dict[str, Any] = {
-        "run_folder": str(run_dir),
+        "file_path": run_path,
+        "run_folder": run_path,
         "dataset_name": run_dir.name,
         "timestamp": None,
         # Core requested metrics
@@ -112,7 +141,6 @@ def scrape_run(run_dir: Path) -> dict[str, Any]:
     }
 
     # 1. Summary JSON
-    summary: dict[str, Any] = {}
     if located["summary_json"]:
         with located["summary_json"].open("r", encoding="utf-8") as f:
             summary = json.load(f)
@@ -176,9 +204,13 @@ def scrape_run(run_dir: Path) -> dict[str, Any]:
         if iter_rows:
             last_iter = iter_rows[-1]
             if record["final_objective_cost"] is None:
-                record["final_objective_cost"] = round_hundredths(to_float(last_iter.get("Current_Total")))
+                record["final_objective_cost"] = round_hundredths(
+                    to_float(last_iter.get("Current_Total"))
+                )
             if record["custom_penalty"] is None:
-                record["custom_penalty"] = round_hundredths(to_float(last_iter.get("Best_Custom_Total")))
+                record["custom_penalty"] = round_hundredths(
+                    to_float(last_iter.get("Best_Custom_Total"))
+                )
             record["cost_breakdown"]["iter_final_current_total"] = round_hundredths(
                 to_float(last_iter.get("Current_Total"))
             )
@@ -232,15 +264,21 @@ def scrape_run(run_dir: Path) -> dict[str, Any]:
         last_eval = eval_rows[-1] if eval_rows else {}
         record["cost_breakdown"].update({
             "eval_last_hard_penalty": round_hundredths(to_float(last_eval.get("HardPenalty"))),
-            "eval_last_weighted_penalty": round_hundredths(to_float(last_eval.get("WeightedPenalty"))),
-            "eval_min_weighted_penalty": round_hundredths(min(weighted_penalties))
-            if weighted_penalties
-            else None,
-            "eval_max_weighted_penalty": round_hundredths(max(weighted_penalties))
-            if weighted_penalties
-            else None,
-            "eval_min_hard_penalty": round_hundredths(min(hard_penalties)) if hard_penalties else None,
-            "eval_max_hard_penalty": round_hundredths(max(hard_penalties)) if hard_penalties else None,
+            "eval_last_weighted_penalty": round_hundredths(
+                to_float(last_eval.get("WeightedPenalty"))
+            ),
+            "eval_min_weighted_penalty": (
+                round_hundredths(min(weighted_penalties)) if weighted_penalties else None
+            ),
+            "eval_max_weighted_penalty": (
+                round_hundredths(max(weighted_penalties)) if weighted_penalties else None
+            ),
+            "eval_min_hard_penalty": (
+                round_hundredths(min(hard_penalties)) if hard_penalties else None
+            ),
+            "eval_max_hard_penalty": (
+                round_hundredths(max(hard_penalties)) if hard_penalties else None
+            ),
             "eval_sum_hard_delta": round_hundredths(delta_sums["HardDelta"]),
             "eval_sum_soft_delta": round_hundredths(delta_sums["SoftDelta"]),
             "eval_sum_custom_timing_delta": round_hundredths(delta_sums["CustomTimingDelta"]),
@@ -258,11 +296,13 @@ def scrape_run(run_dir: Path) -> dict[str, Any]:
 
 def main() -> None:
     if not DIAGNOSTICS_DIR.is_dir():
-        raise FileNotFoundError(f"Directory '{DIAGNOSTICS_DIR}' not found relative to current working directory.")
+        raise FileNotFoundError(
+            f"Directory '{DIAGNOSTICS_DIR}' not found relative to current working directory."
+        )
 
-    run_dirs = sorted([p for p in DIAGNOSTICS_DIR.iterdir() if p.is_dir()])
+    run_dirs = find_run_directories(DIAGNOSTICS_DIR)
     if not run_dirs:
-        print(f"No run subdirectories found inside '{DIAGNOSTICS_DIR}'.")
+        print(f"No run directories found inside '{DIAGNOSTICS_DIR}'.")
         return
 
     all_records = [scrape_run(d) for d in run_dirs]
@@ -275,6 +315,7 @@ def main() -> None:
     flat_rows: list[dict[str, Any]] = []
     for rec in all_records:
         row: dict[str, Any] = {
+            "file_path": rec["file_path"],
             "run_folder": rec["run_folder"],
             "dataset_name": rec["dataset_name"],
             "timestamp": rec["timestamp"],
@@ -312,7 +353,7 @@ def main() -> None:
     print(f"Wrote {OUTPUT_JSON} and {OUTPUT_CSV}")
     for rec in all_records:
         print(
-            f" - {rec['run_folder']}: time={rec['time_elapsed_minutes']} min, "
+            f" - {rec['file_path']}: time={rec['time_elapsed_minutes']} min, "
             f"obj={rec['final_objective_cost']}, custom={rec['custom_penalty']}, "
             f"gen={rec['total_candidates_generated']}, checked={rec['total_candidates_checked']}, "
             f"reasons_sum={rec['reasons_total_sum']}"
