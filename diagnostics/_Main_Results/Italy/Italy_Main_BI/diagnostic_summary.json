@@ -1,6 +1,6 @@
 {
     "dataset_name": "Italy",
-    "timestamp": "2026-12-03T04:42:53.325083",
+    "timestamp": "2026-12-10T15:48:04.288796",
     "run_options": {
         "Soft/Custom Weight": 10.0,
         "Total Iterations": 2000,
@@ -9,10 +9,10 @@
         "Cooling Rate": 0.0,
         "Maximum Candidates": 20
     },
-    "total_candidates_generated": 512919650,
+    "total_candidates_generated": 542646000,
     "starting_custom_penalty": 389.84,
     "ending_custom_penalty": 389.84,
     "starting_weighted_objective_penalty": 659.84,
     "ending_weighted_objective_penalty": 659.84,
-    "time_elapsed_seconds": 2375.9146
+    "time_elapsed_seconds": 3572.167
 }

@@ -505,7 +505,8 @@ class Scheduler:
                     slot_info_list = self.best_snapshot[lesson]                
                 full_slots_map = {ts: (duration, c_penalty) for ts, duration, c_penalty in slot_info_list}
                 for ts, duration, _ in slot_info_list:
-                    swap_slots_set.add((lesson, (ts[0], ts[1]), duration))
+                    if lesson.movable and lesson.students:
+                        swap_slots_set.add((lesson, (ts[0], ts[1]), duration))
                 if full_slots_map:
                     self.assign_lesson(lesson, full_slots_map)
                 # Check overall assignment status across all lessons

@@ -84,28 +84,20 @@ def save_optimization_diagnostics(
     merged_options = dict(Scheduler.BASE_RUN_OPTIONS)
     if run_options:
         merged_options.update(run_options)
-
     soft_weight = float(merged_options["Soft/Custom Weight"])
 
     # 1. Save iteration_data.csv
     if isinstance(iteration_data, pd.DataFrame):
         iter_df = iteration_data.copy()
         iter_df.to_csv(run_dir / "iteration_data.csv", index=False)
-    elif isinstance(iteration_data, list):
-        iter_df = pd.DataFrame(iteration_data)
-        iter_df.to_csv(run_dir / "iteration_data.csv", index=False)
     else:
-        iter_df = pd.DataFrame()
-
+        raise KeyError
     # 2. Save transition_data.csv
     if isinstance(transition_data, pd.DataFrame):
         trans_df = transition_data.copy()
         trans_df.to_csv(run_dir / "transition_data.csv", index=False)
-    elif isinstance(transition_data, list):
-        trans_df = pd.DataFrame(transition_data)
-        trans_df.to_csv(run_dir / "transition_data.csv", index=False)
     else:
-        trans_df = pd.DataFrame()
+        raise KeyError
 
     # 3. Save candidate_data.json & candidate_reason_counter.json
     if isinstance(candidate_data, dict):
@@ -113,23 +105,9 @@ def save_optimization_diagnostics(
         total_candidates = int(sum(v for v in reason_counter.values() if isinstance(v, (int, float))))
         with open(run_dir / "candidate_data.json", "w", encoding="utf-8") as f:
             json.dump(candidate_data, f, indent=4)
-        with open(run_dir / "candidate_reason_counter.json", "w", encoding="utf-8") as f:
-            json.dump(reason_counter, f, indent=4)
-    elif isinstance(candidate_data, pd.DataFrame):
-        candidate_data.to_json(run_dir / "candidate_data.json", orient="records", indent=4)
-        reason_counter = {}
-        total_candidates = int(len(trans_df))
-        with open(run_dir / "candidate_reason_counter.json", "w", encoding="utf-8") as f:
-            json.dump(reason_counter, f, indent=4)
     else:
-        reason_counter = {}
-        total_candidates = int(len(trans_df))
-        with open(run_dir / "candidate_data.json", "w", encoding="utf-8") as f:
-            json.dump(candidate_data if candidate_data is not None else {}, f, indent=4)
-        with open(run_dir / "candidate_reason_counter.json", "w", encoding="utf-8") as f:
-            json.dump(reason_counter, f, indent=4)
+        raise KeyError
 
-    # 4. Compute starting and ending custom & weighted objective penalties
     start_custom_penalty = None
     end_custom_penalty = None
     start_weighted_objective = None
@@ -798,10 +776,10 @@ with tab_solver:
                                     required=True,
                                 ),
                                 "Starting Temperature": st.column_config.NumberColumn(
-                                    min_value=0.0, max_value=500.0, step=0.5, format="%.3f", required=True
+                                    min_value=0.0, max_value=500.0, step=0.001, format="%.3f", required=True
                                 ),
                                 "Cooling Rate": st.column_config.NumberColumn(
-                                    min_value=0.0, max_value=0.9999, step=0.0010, format="%.4f", required=True
+                                    min_value=0.0, max_value=0.9999, step=0.0001, format="%.4f", required=True
                                 ),
                                 "Maximum Candidates": st.column_config.NumberColumn(
                                     min_value=1, max_value=1000, step=1, required=True

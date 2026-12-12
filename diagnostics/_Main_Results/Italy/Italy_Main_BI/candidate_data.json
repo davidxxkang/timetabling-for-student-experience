@@ -1,12 +1,12 @@
 {
-    "swap_DurationMismatch": 245160955,
-    "swap_DisjointPeople": 244917359,
-    "swap_XHSTT-Constraint": 12170554,
-    "swap_SlotConflict": 9435237,
-    "swap_accepted": 39193,
-    "shift_XHSTT-Constraint": 1029237,
-    "shift_SlotConflict": 32602,
-    "shift_InvalidBounds": 93150,
-    "shift_accepted": 20000,
-    "swap_TabuList": 21363
+    "swap_DisjointPeople": 223440000,
+    "swap_SlotConflict": 9946000,
+    "swap_DurationMismatch": 246234000,
+    "swap_XHSTT-Constraint": 12478000,
+    "swap_accepted": 2001,
+    "shift_XHSTT-Constraint": 44474394,
+    "shift_SlotConflict": 1811606,
+    "shift_InvalidBounds": 4236000,
+    "shift_accepted": 22000,
+    "swap_TabuList": 1999
 }

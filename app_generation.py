@@ -1,4 +1,5 @@
 from __future__ import annotations
+from re import S
 import streamlit as st
 import pandas as pd
 import io
@@ -178,22 +179,20 @@ def check_slot(new_slot: TimeSlot,
                     return False, "XHSTT-Constraint"
 
         for c in person.constraints.get("AvoidClashes", []):
+            violation_change = 0
             if c.required and isinstance(c, AvoidClashes):
-                for i in range(duration):
-                    chk_p = p + i
-                    #check overlaps for each duration
-                    for other_lesson in sc.ACTIVE_SCHEDULE[chk_p][d].lessons:
-                        if other_lesson in (lesson, swap_lesson):
-                            continue
-                        
-                        shared = other_lesson.people_set & lesson.people_set
-
-                        if any(
-                            "AvoidClashes" in c_person.constraints
-                            for c_person in shared
-                        ):
-                            if c.required:
-                                return False, "XHSTT-Constraint"
+                category = 'students' if isinstance(person, Student) else 'teachers'
+                for p, d in prev_slot_tuples:
+                    count = sc.ACTIVE_SCHEDULE[p][d].busymap[category].get(person, 0)
+                    if count > 1:
+                        violation_change -= (count - 1)
+                for p, d in new_slot_tuples:
+                    count = sc.ACTIVE_SCHEDULE[p][d].busymap[category].get(person, 0)
+                    if count > 0: #lesson already exists
+                        violation_change += (count)
+                    
+            if violation_change > 0:
+                return False, "XHSTT-Constraint"        
 
         for c in person.constraints.get("ClusterBusyTimes", []):
             if c.required and isinstance(c, ClusterBusyTimes):
@@ -292,7 +291,7 @@ def generate_candidates(sc, k_max, candidate_category=None, iteration=0, tabu_li
             rejection_reason = None
             if dur1 != dur2:
                 rejection_reason = "DurationMismatch"
-            elif t2 in l1.assigned_slots_info or t1 in l2.assigned_slots_info:
+            elif any((period_time, t2[1]) in l1.assigned_slots_info for period_time in range(t2[0], t2[0] + dur2)) or any((period_time, t1[1]) in l2.assigned_slots_info for period_time in range(t1[0], t1[0] + dur1)):
                 rejection_reason = "SlotConflict"
             elif l1.people_set.isdisjoint(l2.people_set):
                 rejection_reason = "DisjointPeople"
@@ -347,7 +346,7 @@ def generate_candidates(sc, k_max, candidate_category=None, iteration=0, tabu_li
             
             if any(not sc.is_valid_slot(p2 + j, d2) for j in range(dur1)):
                 rejection_reason = "InvalidBounds"
-            elif t2 in l1.assigned_slots_info:
+            elif any((period_time, t2[1]) in l1.assigned_slots_info for period_time in range(t2[0], t2[0] + dur1)):
                 rejection_reason = "SlotConflict"
             elif ("shift", l1.name, t1, t2, None) in tabu_list_set:
                 rejection_reason = "TabuList"
@@ -565,7 +564,6 @@ def run_schedule_optimization(sc, run_options, verbose=True):
     sc.temp = start_temp
     lesson_tabu_deque = deque(maxlen=TENURE)
     lesson_tabu_set = set()
-    slots_list = list(sc.swap_slots_set)
     
     st.markdown("### Simulated Annealing Optimization")
     iteration_data = []
@@ -615,6 +613,8 @@ def run_schedule_optimization(sc, run_options, verbose=True):
     
     progress_bar = st.progress(0.0, text="Initializing optimization engine...")
     st.divider()
+    slots_list = list(sc.swap_slots_set)
+   
     
     start_time = time.time()
     core_algo_time = 0.0
@@ -655,7 +655,7 @@ def run_schedule_optimization(sc, run_options, verbose=True):
             )
         
             if accept:
-                if not (isinstance(slot_a, TimeSlot) or not isinstance(slot_b, TimeSlot)):
+                if not isinstance(slot_a, TimeSlot) or not isinstance(slot_b, TimeSlot):
                     st.error(
                         f"Accepted move blocked by TimeSlot guard: "
                         f"slot_a type={type(slot_a)}, slot_b type={type(slot_b)}"
@@ -703,7 +703,6 @@ def run_schedule_optimization(sc, run_options, verbose=True):
                     best_custom_timing = curr_custom_timing
                     best_custom_order = curr_custom_order
                     best_custom_total = curr_custom_total
-                    
                     toast_msg = []
                     if drop_hard > EPSILON:
                         toast_msg.append(f"Hard: -{drop_hard:.2f}")
@@ -780,8 +779,7 @@ def run_schedule_optimization(sc, run_options, verbose=True):
     
     iteration_df = pd.DataFrame(iteration_data)
     transition_df = pd.DataFrame(transition_data)
-    
     st.write(transition_df.head())
     st.write(iteration_df.head())
-    
+    st.write(candidate_category)    
     return core_algo_time, sc.get_master_clash_report(), iteration_df, transition_df, candidate_category

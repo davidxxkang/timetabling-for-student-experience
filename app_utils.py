@@ -28,7 +28,6 @@ def calculate_schedule_penalty(
 
     for constraint in sc.constraint_list:
         prev_penalty = constraint.latest_penalty
-
         penalty = constraint.get_deviation(sc, verbose=verbose, update_state=update_state)
         
         constraint_penalties[constraint.name] = penalty

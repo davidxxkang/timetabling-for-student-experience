@@ -179,8 +179,7 @@ def read_solution_df(df: pd.DataFrame, sc: Scheduler):
                 swap_slots_set.add((lesson_obj, (start_p, start_d), curr_dur))
             
             ptr1 = ptr2
-            
-    sc.swap_slots_set = swap_slots_set                    
+    sc.swap_slots_set = {s for s in swap_slots_set if s[0].students}
     sc.start_snapshot = snapshot
     return snapshot
 
@@ -297,6 +296,8 @@ def read_solution_custom(xml_source, sc: Scheduler):
                     f"Warning: Lesson '{lesson.name}' expected {lesson.duration} total periods, "
                     f"but assigned {assigned_count} slots in the solution."
                 )
-        sc.swap_slots_set = swap_slots_set
-        sc.start_snapshot = snapshot
-        return snapshot
+
+    sc.swap_slots_set = {s for s in swap_slots_set if s[0].students}                
+
+    sc.start_snapshot = snapshot
+    return snapshot
