@@ -179,19 +179,22 @@ def check_slot(new_slot: TimeSlot,
                     return False, "XHSTT-Constraint"
 
         for c in person.constraints.get("AvoidClashes", []):
-            violation_change = 0
-            if c.required and isinstance(c, AvoidClashes):
-                category = 'students' if isinstance(person, Student) else 'teachers'
-                for p, d in prev_slot_tuples:
-                    count = sc.ACTIVE_SCHEDULE[p][d].busymap[category].get(person, 0)
-                    if count > 1:
-                        violation_change -= (count - 1)
-                for p, d in new_slot_tuples:
-                    count = sc.ACTIVE_SCHEDULE[p][d].busymap[category].get(person, 0)
-                    if count > 0: #lesson already exists
-                        violation_change += (count)
-                    
-            if violation_change > 0:
+            category = 'students' if isinstance(person, Student) else 'teachers'
+            prev_violations = 0 
+            new_violations = 0 
+            for p, d in prev_slot_tuples | new_slot_tuples:
+                #convert into pure busy count
+                base_busy_count = sc.ACTIVE_SCHEDULE[p][d].busymap[category].get(person, 0)
+                prev_violations += max(0, base_busy_count - 1)
+                delta = 0
+                if (p, d) in prev_slot_tuples:
+                    delta -= 1
+                if (p, d) in new_slot_tuples:
+                    delta += 1
+                new_busy_count = base_busy_count + delta
+                #translate back to constraint measurement
+                new_violations += max(0, new_busy_count - 1)
+            if new_violations > prev_violations:
                 return False, "XHSTT-Constraint"        
 
         for c in person.constraints.get("ClusterBusyTimes", []):
@@ -559,7 +562,7 @@ def run_schedule_optimization(sc, run_options, verbose=True):
     sc.start_temp = start_temp
     cooling_rate = curr_options['Cooling Rate']
     max_candidates = curr_options['Maximum Candidates']
-    ui_update_interval = min(sc.UI_UPDATE_CYCLE, max_iterations / 10)
+    ui_update_interval = int(min(sc.UI_UPDATE_CYCLE, max_iterations / 100))
     
     sc.temp = start_temp
     lesson_tabu_deque = deque(maxlen=TENURE)
