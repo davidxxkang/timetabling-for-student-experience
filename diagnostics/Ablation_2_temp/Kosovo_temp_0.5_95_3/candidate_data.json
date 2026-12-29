@@ -1,0 +1,12 @@
+{
+    "swap_DisjointPeople": 4249243,
+    "swap_SlotConflict": 319147,
+    "swap_XHSTT-Constraint": 100851,
+    "swap_DurationMismatch": 306968,
+    "swap_accepted": 10000,
+    "shift_XHSTT-Constraint": 4876796,
+    "shift_SlotConflict": 217676,
+    "shift_SelfCollision": 6522,
+    "shift_accepted": 4982,
+    "shift_InvalidBounds": 5715
+}

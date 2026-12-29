@@ -1,0 +1,18 @@
+{
+    "dataset_name": "Brazil",
+    "timestamp": "2026-12-27T08:12:14.429718",
+    "run_options": {
+        "Soft/Custom Weight": 10.0,
+        "Total Iterations": 2000,
+        "Acceptance Method": "Best Improvement",
+        "Starting Temperature": 0.0,
+        "Cooling Rate": 0.0,
+        "Maximum Candidates": 20
+    },
+    "total_candidates_generated": 45410000,
+    "starting_custom_penalty": 121.8782,
+    "ending_custom_penalty": 121.8577,
+    "starting_weighted_objective_penalty": 631.8782,
+    "ending_weighted_objective_penalty": 631.8577,
+    "time_elapsed_seconds": 575.9942
+}

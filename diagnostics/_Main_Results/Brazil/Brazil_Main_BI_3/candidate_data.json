@@ -1,0 +1,20 @@
+{
+    "swap_DurationMismatch": 17600000,
+    "swap_AvoidClashes": 1523457,
+    "swap_DisjointPeople": 13102013,
+    "swap_SlotConflict": 2991987,
+    "swap_SpreadEvents": 94996,
+    "swap_AvoidUnavailableTimes": 267562,
+    "swap_PreferTimes": 133999,
+    "swap_SplitEvents": 181987,
+    "swap_accepted": 12000,
+    "shift_AvoidClashes": 4668000,
+    "shift_SplitEvents": 262001,
+    "shift_InvalidBounds": 1100000,
+    "shift_SpreadEvents": 425998,
+    "shift_SlotConflict": 864001,
+    "shift_SelfCollision": 112000,
+    "shift_PreferTimes": 592000,
+    "shift_AvoidUnavailableTimes": 1476000,
+    "swap_TabuList": 1999
+}

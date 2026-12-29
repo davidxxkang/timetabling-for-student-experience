@@ -1,0 +1,17 @@
+{
+    "swap_DurationMismatch": 4461100,
+    "swap_DisjointPeople": 4178640,
+    "swap_SlotConflict": 182110,
+    "swap_accepted": 10000,
+    "shift_SpreadEvents": 420093,
+    "shift_SlotConflict": 66623,
+    "shift_InvalidBounds": 149016,
+    "shift_AvoidUnavailableTimes": 167487,
+    "shift_AvoidClashes": 471296,
+    "shift_PreferTimes": 710574,
+    "shift_accepted": 5006,
+    "swap_AvoidClashes": 95142,
+    "swap_PreferTimes": 72040,
+    "swap_AvoidUnavailableTimes": 14072,
+    "swap_SpreadEvents": 50121
+}

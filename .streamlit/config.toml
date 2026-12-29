@@ -1,0 +1,5 @@
+[server]
+fileWatcherType = "none"
+runOnSave = false
+websocketPingInterval = 30
+disconnectedSessionTTL = 3600

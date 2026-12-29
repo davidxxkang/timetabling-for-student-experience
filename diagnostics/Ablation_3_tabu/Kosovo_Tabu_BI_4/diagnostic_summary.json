@@ -1,0 +1,18 @@
+{
+    "dataset_name": "Kosovo",
+    "timestamp": "2026-12-21T21:34:09.900531",
+    "run_options": {
+        "Soft/Custom Weight": 10.0,
+        "Total Iterations": 2000,
+        "Acceptance Method": "Best Improvement",
+        "Starting Temperature": 0.0,
+        "Cooling Rate": 0.0,
+        "Maximum Candidates": 20
+    },
+    "total_candidates_generated": 32612437,
+    "starting_custom_penalty": 681.6603,
+    "ending_custom_penalty": 668.6331,
+    "starting_weighted_objective_penalty": 681.6603,
+    "ending_weighted_objective_penalty": 668.6331,
+    "time_elapsed_seconds": 3845.5924
+}

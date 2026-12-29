@@ -1,0 +1,18 @@
+{
+    "dataset_name": "Italy",
+    "timestamp": "2026-12-17T22:20:21.376243",
+    "run_options": {
+        "Soft/Custom Weight": 10,
+        "Total Iterations": 2000,
+        "Acceptance Method": "Best Improvement",
+        "Starting Temperature": 0,
+        "Cooling Rate": 0,
+        "Maximum Candidates": 50
+    },
+    "total_candidates_generated": 110114241,
+    "starting_custom_penalty": 389.844,
+    "ending_custom_penalty": 385.4013,
+    "starting_weighted_objective_penalty": 659.844,
+    "ending_weighted_objective_penalty": 655.4013,
+    "time_elapsed_seconds": 4665.5085
+}

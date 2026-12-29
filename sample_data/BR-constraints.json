@@ -1,0 +1,933 @@
+{
+  "AssignTime": [
+    {
+      "Name": "AssignTimes",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_AllEvents"
+          ]
+        }
+      ]
+    }
+  ],
+  "SplitEvents": [
+    {
+      "Name": "SplitEventsConstraint",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_AllEvents"
+          ]
+        }
+      ],
+      "MinimumDuration": 1,
+      "MaximumDuration": 2,
+      "MinimumAmount": 1,
+      "MaximumAmount": 999
+    }
+  ],
+  "PreferTimes": [
+    {
+      "Name": "PreferredTimes",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_AllEvents"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_TimesDurationTwo"
+      ],
+      "Duration": 2
+    }
+  ],
+  "LinkEvents": [],
+  "SpreadEvents": [
+    {
+      "Name": "SpreadEvents_2",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_T1-S1",
+            "gr_T1-S2",
+            "gr_T1-S6",
+            "gr_T1-S7",
+            "gr_T1-S8",
+            "gr_T10-S1",
+            "gr_T10-S2",
+            "gr_T10-S3",
+            "gr_T10-S4",
+            "gr_T10-S5",
+            "gr_T11-S10",
+            "gr_T11-S11",
+            "gr_T11-S12",
+            "gr_T11-S6",
+            "gr_T11-S7",
+            "gr_T11-S8",
+            "gr_T11-S9",
+            "gr_T12-S1",
+            "gr_T12-S2",
+            "gr_T12-S3",
+            "gr_T12-S4",
+            "gr_T12-S5",
+            "gr_T12-S6",
+            "gr_T12-S7",
+            "gr_T13-S10",
+            "gr_T13-S11",
+            "gr_T13-S12",
+            "gr_T13-S8",
+            "gr_T13-S9",
+            "gr_T14-S1",
+            "gr_T14-S11",
+            "gr_T14-S12",
+            "gr_T14-S2",
+            "gr_T14-S3",
+            "gr_T14-S4",
+            "gr_T15-S10",
+            "gr_T15-S5",
+            "gr_T15-S6",
+            "gr_T15-S7",
+            "gr_T15-S8",
+            "gr_T15-S9",
+            "gr_T16-S1",
+            "gr_T16-S2",
+            "gr_T16-S3",
+            "gr_T16-S4",
+            "gr_T16-S5",
+            "gr_T16-S6",
+            "gr_T17-S10",
+            "gr_T17-S11",
+            "gr_T17-S12",
+            "gr_T17-S7",
+            "gr_T17-S8",
+            "gr_T17-S9",
+            "gr_T18-S1",
+            "gr_T18-S2",
+            "gr_T18-S3",
+            "gr_T18-S4",
+            "gr_T18-S5",
+            "gr_T18-S6",
+            "gr_T18-S7",
+            "gr_T19-S8",
+            "gr_T2-S10",
+            "gr_T2-S11",
+            "gr_T2-S12",
+            "gr_T2-S2",
+            "gr_T2-S3",
+            "gr_T2-S5",
+            "gr_T2-S9",
+            "gr_T20-S10",
+            "gr_T20-S11",
+            "gr_T20-S12",
+            "gr_T20-S9",
+            "gr_T21-S10",
+            "gr_T21-S11",
+            "gr_T21-S12",
+            "gr_T21-S9",
+            "gr_T22-S1",
+            "gr_T22-S10",
+            "gr_T22-S11",
+            "gr_T22-S12",
+            "gr_T22-S2",
+            "gr_T22-S3",
+            "gr_T22-S4",
+            "gr_T22-S9",
+            "gr_T23-S1",
+            "gr_T23-S10",
+            "gr_T23-S11",
+            "gr_T23-S12",
+            "gr_T23-S2",
+            "gr_T23-S3",
+            "gr_T23-S4",
+            "gr_T23-S5",
+            "gr_T23-S6",
+            "gr_T23-S7",
+            "gr_T23-S8",
+            "gr_T23-S9",
+            "gr_T3-S4",
+            "gr_T4-S1",
+            "gr_T4-S4",
+            "gr_T5-S5",
+            "gr_T5-S6",
+            "gr_T5-S7",
+            "gr_T5-S8",
+            "gr_T6-S1",
+            "gr_T6-S10",
+            "gr_T6-S11",
+            "gr_T6-S12",
+            "gr_T6-S5",
+            "gr_T6-S6",
+            "gr_T6-S7",
+            "gr_T6-S8",
+            "gr_T6-S9",
+            "gr_T7-S2",
+            "gr_T7-S3",
+            "gr_T7-S4",
+            "gr_T8-S1",
+            "gr_T8-S10",
+            "gr_T8-S11",
+            "gr_T8-S12",
+            "gr_T8-S2",
+            "gr_T8-S3",
+            "gr_T8-S4",
+            "gr_T8-S8",
+            "gr_T8-S9",
+            "gr_T9-S5",
+            "gr_T9-S6",
+            "gr_T9-S7"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_Fr",
+        "gr_Mo",
+        "gr_Th",
+        "gr_Tu",
+        "gr_We"
+      ],
+      "Minimum": 0,
+      "Maximum": 1
+    }
+  ],
+  "DistributeSplitEvents": [
+    {
+      "Name": "DistributeSplit_1",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_T1-S1",
+            "gr_T1-S2",
+            "gr_T10-S1",
+            "gr_T10-S2",
+            "gr_T10-S3",
+            "gr_T10-S4",
+            "gr_T10-S5",
+            "gr_T11-S10",
+            "gr_T11-S11",
+            "gr_T11-S12",
+            "gr_T11-S6",
+            "gr_T11-S7",
+            "gr_T11-S8",
+            "gr_T11-S9",
+            "gr_T12-S1",
+            "gr_T12-S2",
+            "gr_T12-S3",
+            "gr_T12-S4",
+            "gr_T14-S1",
+            "gr_T14-S11",
+            "gr_T14-S12",
+            "gr_T14-S2",
+            "gr_T14-S3",
+            "gr_T14-S4",
+            "gr_T15-S10",
+            "gr_T15-S5",
+            "gr_T15-S6",
+            "gr_T15-S7",
+            "gr_T15-S8",
+            "gr_T15-S9",
+            "gr_T16-S1",
+            "gr_T16-S2",
+            "gr_T16-S3",
+            "gr_T16-S4",
+            "gr_T16-S5",
+            "gr_T16-S6",
+            "gr_T17-S10",
+            "gr_T17-S11",
+            "gr_T17-S12",
+            "gr_T17-S7",
+            "gr_T17-S8",
+            "gr_T17-S9",
+            "gr_T18-S1",
+            "gr_T18-S2",
+            "gr_T18-S3",
+            "gr_T18-S4",
+            "gr_T18-S5",
+            "gr_T18-S6",
+            "gr_T18-S7",
+            "gr_T19-S8",
+            "gr_T20-S10",
+            "gr_T20-S11",
+            "gr_T20-S12",
+            "gr_T20-S9",
+            "gr_T23-S1",
+            "gr_T23-S10",
+            "gr_T23-S11",
+            "gr_T23-S12",
+            "gr_T23-S2",
+            "gr_T23-S3",
+            "gr_T23-S4",
+            "gr_T23-S5",
+            "gr_T23-S6",
+            "gr_T23-S7",
+            "gr_T23-S8",
+            "gr_T23-S9",
+            "gr_T3-S4",
+            "gr_T6-S1",
+            "gr_T6-S10",
+            "gr_T6-S11",
+            "gr_T6-S12",
+            "gr_T6-S5",
+            "gr_T6-S6",
+            "gr_T6-S7",
+            "gr_T6-S8",
+            "gr_T6-S9",
+            "gr_T7-S2",
+            "gr_T7-S3",
+            "gr_T7-S4",
+            "gr_T8-S1",
+            "gr_T8-S10",
+            "gr_T8-S11",
+            "gr_T8-S12",
+            "gr_T8-S2",
+            "gr_T8-S3",
+            "gr_T8-S4",
+            "gr_T8-S8",
+            "gr_T8-S9",
+            "gr_T9-S5",
+            "gr_T9-S6",
+            "gr_T9-S7"
+          ]
+        }
+      ],
+      "Duration": 2,
+      "Minimum": 1,
+      "Maximum": 1
+    },
+    {
+      "Name": "DistributeSplit_2",
+      "Required": false,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "EventGroups",
+          "values": [
+            "gr_T1-S6",
+            "gr_T1-S7",
+            "gr_T1-S8",
+            "gr_T12-S5",
+            "gr_T12-S6",
+            "gr_T12-S7",
+            "gr_T13-S10",
+            "gr_T13-S11",
+            "gr_T13-S12",
+            "gr_T13-S8",
+            "gr_T13-S9",
+            "gr_T2-S10",
+            "gr_T2-S11",
+            "gr_T2-S12",
+            "gr_T2-S3",
+            "gr_T2-S5",
+            "gr_T2-S9"
+          ]
+        }
+      ],
+      "Duration": 2,
+      "Minimum": 2,
+      "Maximum": 2
+    }
+  ],
+  "AvoidClashes": [
+    {
+      "Name": "NoResourceClashes",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "gr_Classes",
+            "gr_Teachers"
+          ]
+        }
+      ]
+    }
+  ],
+  "AvoidUnavailableTimes": [
+    {
+      "Name": "AvoidUnavailableTimes_T1",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T1"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T3",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T3"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Th_4",
+        "Th_5",
+        "Tu_4",
+        "Tu_5",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T4",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T4"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T5",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T5"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T6",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T6"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T7",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T7"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T8",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T8"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T10",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T10"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T11",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T11"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T13",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T13"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T16",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T16"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Th_4",
+        "Th_5",
+        "We_4",
+        "We_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T18",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T18"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Th_1",
+        "Th_2"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T19",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T19"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "We_4",
+        "We_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T20",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T20"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "We_1",
+        "We_2",
+        "We_3"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T21",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T21"
+          ]
+        }
+      ],
+      "Times": [
+        "Fr_1",
+        "Fr_2",
+        "Fr_3",
+        "Fr_4",
+        "Fr_5",
+        "Mo_4",
+        "Mo_5",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Tu_1",
+        "Tu_2",
+        "Tu_3",
+        "Tu_4",
+        "Tu_5",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5"
+      ]
+    },
+    {
+      "Name": "AvoidUnavailableTimes_T22",
+      "Required": true,
+      "Weight": "1",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T22"
+          ]
+        }
+      ],
+      "Times": [
+        "Mo_1",
+        "Mo_2",
+        "Mo_3",
+        "Mo_4",
+        "Mo_5",
+        "Th_1",
+        "Th_2",
+        "Th_3",
+        "Th_4",
+        "Th_5",
+        "We_1",
+        "We_2",
+        "We_3",
+        "We_4",
+        "We_5"
+      ]
+    }
+  ],
+  "ClusterBusyTimes": [
+    {
+      "Name": "MaxNofDaysConstraint_T_days_1",
+      "Required": false,
+      "Weight": "9",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T19",
+            "T21",
+            "T3",
+            "T4",
+            "T5"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_Fr",
+        "gr_Mo",
+        "gr_Th",
+        "gr_Tu",
+        "gr_We"
+      ],
+      "Minimum": 0,
+      "Maximum": 1
+    },
+    {
+      "Name": "MaxNofDaysConstraint_T_days_2",
+      "Required": false,
+      "Weight": "9",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T10",
+            "T20",
+            "T22",
+            "T7",
+            "T9"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_Fr",
+        "gr_Mo",
+        "gr_Th",
+        "gr_Tu",
+        "gr_We"
+      ],
+      "Minimum": 0,
+      "Maximum": 2
+    },
+    {
+      "Name": "MaxNofDaysConstraint_T_days_3",
+      "Required": false,
+      "Weight": "9",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T11",
+            "T17"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_Fr",
+        "gr_Mo",
+        "gr_Th",
+        "gr_Tu",
+        "gr_We"
+      ],
+      "Minimum": 0,
+      "Maximum": 3
+    },
+    {
+      "Name": "MaxNofDaysConstraint_T_days_4",
+      "Required": false,
+      "Weight": "9",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "Resources",
+          "values": [
+            "T1",
+            "T13",
+            "T14",
+            "T15",
+            "T16",
+            "T18",
+            "T6",
+            "T8"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_Fr",
+        "gr_Mo",
+        "gr_Th",
+        "gr_Tu",
+        "gr_We"
+      ],
+      "Minimum": 0,
+      "Maximum": 4
+    }
+  ],
+  "LimitIdleTimes": [
+    {
+      "Name": "noIDLETimesT",
+      "Required": false,
+      "Weight": "3",
+      "CostFunction": "Linear",
+      "AppliesTo": [
+        {
+          "type": "ResourceGroups",
+          "values": [
+            "gr_Teachers"
+          ]
+        }
+      ],
+      "TimeGroups": [
+        "gr_Fr",
+        "gr_Mo",
+        "gr_Th",
+        "gr_Tu",
+        "gr_We"
+      ],
+      "Minimum": 0,
+      "Maximum": 0
+    }
+  ],
+  "LimitBusyTimes": []
+}
